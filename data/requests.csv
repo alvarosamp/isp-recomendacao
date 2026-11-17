@@ -1,0 +1,217 @@
+id,city_id,sector,street,lat,lng,created_at,nearest_cto,distance_m,triage,monthly_price,synthetic
+PED-0001,pouso-alegre,Leste,Rua Fausto Campanella,-22.2191492,-45.9230098,2026-10-13,CTO-POU-001,0,capacity,99.9,True
+PED-0002,pouso-alegre,Sul,Rua Joaquim Benedito de Paula,-22.2416575,-45.9291118,2026-10-06,CTO-POU-009,87,incident,99.9,True
+PED-0003,pouso-alegre,Leste,Rua Vitorino Rigoti,-22.2242679,-45.9262499,2026-09-26,CTO-POU-011,377,outside,99.9,True
+PED-0004,pouso-alegre,Oeste,Via sem nome no OSM,-22.2243027,-45.9503476,2026-09-13,CTO-POU-021,289,survey,99.9,True
+PED-0005,pouso-alegre,Oeste,Rua Silviano Brandão,-22.2326228,-45.9405055,2026-10-04,CTO-POU-006,197,survey,99.9,True
+PED-0006,pouso-alegre,Norte,Rua Coronel Saturnino de Alcântara,-22.2273282,-45.9386471,2026-10-03,CTO-POU-016,236,survey,99.9,True
+PED-0007,pouso-alegre,Oeste,Rua Oswaldo Cruz,-22.2246238,-45.9417316,2026-09-30,CTO-POU-025,232,survey,99.9,True
+PED-0008,pouso-alegre,Leste,Avenida Ayrton Senna,-22.2389812,-45.9203436,2026-09-10,CTO-POU-027,393,outside,99.9,True
+PED-0009,pouso-alegre,Norte,Rua Dom Assis,-22.2292266,-45.9340856,2026-10-11,CTO-POU-032,162,survey,99.9,True
+PED-0010,pouso-alegre,Leste,Rua Doutor Lecyr Ferreira,-22.2238491,-45.9171329,2026-09-23,CTO-POU-019,345,capacity,99.9,True
+PED-0011,pouso-alegre,Leste,Via sem nome no OSM,-22.2315875,-45.9271377,2026-09-29,CTO-POU-026,511,outside,99.9,True
+PED-0012,pouso-alegre,Oeste,Avenida Dona Eliza Paciulli,-22.2166432,-45.9513675,2026-09-08,CTO-POU-004,172,incident,99.9,True
+PED-0013,pouso-alegre,Norte,Rua Professora Georgina Reis,-22.2230945,-45.9342704,2026-09-12,CTO-POU-003,417,outside,99.9,True
+PED-0014,pouso-alegre,Oeste,Rua Paula Augusta Garcia,-22.2260818,-45.9457013,2026-09-03,CTO-POU-025,332,survey,99.9,True
+PED-0015,pouso-alegre,Leste,Rua Antonieta de Barros Cobra,-22.2280817,-45.92522,2026-10-05,CTO-POU-011,474,outside,99.9,True
+PED-0016,pouso-alegre,Norte,Praça Vereador José Custódio Ferreira,-22.2222603,-45.9398044,2026-10-13,CTO-POU-003,236,survey,99.9,True
+PED-0017,pouso-alegre,Leste,Via sem nome no OSM,-22.2246486,-45.930995,2026-10-01,CTO-POU-034,244,survey,99.9,True
+PED-0018,pouso-alegre,Sul,Rua Oscar Dantas Filho,-22.2443035,-45.9328244,2026-10-01,CTO-POU-009,553,outside,99.9,True
+PED-0019,pouso-alegre,Oeste,Avenida Dona Eliza Paciulli,-22.2211922,-45.9501001,2026-10-17,CTO-POU-013,74,survey,99.9,True
+PED-0020,pouso-alegre,Norte,Rua 7,-22.2191558,-45.9294017,2026-09-18,CTO-POU-035,564,outside,99.9,True
+PED-0021,pouso-alegre,Leste,Avenida Antônio Scodeller,-22.2188222,-45.9161076,2026-09-05,CTO-POU-036,635,outside,99.9,True
+PED-0022,pouso-alegre,Norte,Rua José R. Faanuchi,-22.2148204,-45.9271194,2026-10-17,CTO-POU-035,146,survey,99.9,True
+PED-0023,pouso-alegre,Norte,Rua 4,-22.2188731,-45.931901,2026-10-01,CTO-POU-035,637,outside,99.9,True
+PED-0024,pouso-alegre,Oeste,Rua Três Corações,-22.2359389,-45.9540579,2026-09-22,CTO-POU-033,922,outside,99.9,True
+PED-0025,pouso-alegre,Oeste,Rua Aymorés Sales Nogueira,-22.2261662,-45.9513272,2026-09-26,CTO-POU-005,150,survey,99.9,True
+PED-0026,pouso-alegre,Oeste,Rua General Newton Castelo Branco,-22.2334191,-45.9517674,2026-09-21,CTO-POU-033,562,outside,99.9,True
+PED-0027,pouso-alegre,Sul,Via sem nome no OSM,-22.2438837,-45.9331995,2026-09-24,CTO-POU-009,552,outside,99.9,True
+PED-0028,pouso-alegre,Leste,Avenida Vicente Simões,-22.2319595,-45.9300511,2026-09-26,CTO-POU-031,345,survey,99.9,True
+PED-0029,pouso-alegre,Leste,Rua Coronel Brito Filho,-22.2244716,-45.9255998,2026-10-16,CTO-POU-011,308,survey,99.9,True
+PED-0030,pouso-alegre,Norte,Rua São João,-22.2282597,-45.934069,2026-09-16,CTO-POU-032,65,survey,99.9,True
+PED-0031,pouso-alegre,Norte,Via sem nome no OSM,-22.2195888,-45.9421232,2026-09-15,CTO-POU-014,51,survey,99.9,True
+PED-0032,pouso-alegre,Leste,Via sem nome no OSM,-22.2254759,-45.9149417,2026-09-26,CTO-POU-019,56,capacity,99.9,True
+PED-0033,pouso-alegre,Norte,Avenida Messias Nirceu Morais,-22.2155265,-45.9465415,2026-10-02,CTO-POU-029,111,survey,99.9,True
+PED-0034,pouso-alegre,Leste,Rua Augusto Joaquim de Souza,-22.2210149,-45.9230426,2026-09-12,CTO-POU-001,207,capacity,99.9,True
+PED-0035,pouso-alegre,Sul,Rua Doutor Clóvis Amicis Modesto,-22.2500964,-45.9297271,2026-10-11,CTO-POU-028,658,outside,99.9,True
+PED-0036,pouso-alegre,Leste,Rua Pedro Narciso Rodrigues,-22.2235064,-45.9248352,2026-09-04,CTO-POU-011,258,survey,99.9,True
+PED-0037,santa-rita,Sul,Via sem nome no OSM,-22.2644065,-45.7103328,2026-10-14,CTO-SAN-001,0,capacity,99.9,True
+PED-0038,santa-rita,Oeste,Via sem nome no OSM,-22.2462614,-45.7114855,2026-09-08,CTO-SAN-017,512,outside,99.9,True
+PED-0039,santa-rita,Oeste,Rua Pedro Carletti,-22.2428913,-45.715671,2026-10-14,CTO-SAN-017,77,survey,99.9,True
+PED-0040,santa-rita,Leste,Via sem nome no OSM,-22.2642291,-45.6870545,2026-10-04,CTO-SAN-018,911,outside,99.9,True
+PED-0041,santa-rita,Oeste,Via sem nome no OSM,-22.2461523,-45.7120816,2026-10-06,CTO-SAN-017,462,outside,99.9,True
+PED-0042,santa-rita,Leste,Via sem nome no OSM,-22.2539361,-45.6854345,2026-09-12,CTO-SAN-006,634,outside,99.9,True
+PED-0043,santa-rita,Sul,Rua Loreto Garcia,-22.2560585,-45.7027723,2026-09-29,CTO-SAN-015,234,survey,99.9,True
+PED-0044,santa-rita,Norte,Rua Projetista Mauro Gouvea,-22.2403261,-45.6998654,2026-09-20,CTO-SAN-014,693,outside,99.9,True
+PED-0045,santa-rita,Leste,Via sem nome no OSM,-22.2530089,-45.6817853,2026-09-03,CTO-SAN-019,891,outside,99.9,True
+PED-0046,santa-rita,Sul,Rua Assad Baracat,-22.2611293,-45.6971412,2026-09-11,CTO-SAN-005,212,survey,99.9,True
+PED-0047,santa-rita,Sul,Via sem nome no OSM,-22.2537629,-45.7058434,2026-09-28,CTO-SAN-010,162,capacity,99.9,True
+PED-0048,santa-rita,Sul,Rua Pedro Ribeiro de Carvalho,-22.2640932,-45.7036105,2026-09-05,CTO-SAN-001,693,outside,99.9,True
+PED-0049,santa-rita,Leste,Avenida Francisco Moreira Bilac Pinto,-22.2552381,-45.6932518,2026-10-04,CTO-SAN-016,258,survey,99.9,True
+PED-0050,santa-rita,Leste,Rua José Benedito Coelho,-22.2574995,-45.6927241,2026-09-21,CTO-SAN-018,71,survey,99.9,True
+PED-0051,santa-rita,Leste,Via sem nome no OSM,-22.2551512,-45.6817625,2026-10-01,CTO-SAN-019,1016,outside,99.9,True
+PED-0052,santa-rita,Leste,Via sem nome no OSM,-22.2445224,-45.6919429,2026-09-28,CTO-SAN-020,578,outside,99.9,True
+PED-0053,santa-rita,Leste,Via sem nome no OSM,-22.2593328,-45.6899031,2026-10-13,CTO-SAN-018,303,survey,99.9,True
+PED-0054,santa-rita,Leste,Rua Benedito Ribeiro da Luz,-22.2524429,-45.693115,2026-09-10,CTO-SAN-016,121,survey,99.9,True
+PED-0055,santa-rita,Leste,Via sem nome no OSM,-22.2579563,-45.6822413,2026-09-14,CTO-SAN-018,1009,outside,99.9,True
+PED-0056,santa-rita,Leste,Via sem nome no OSM,-22.2462943,-45.6833913,2026-10-17,CTO-SAN-019,745,outside,99.9,True
+PED-0057,santa-rita,Sul,Via sem nome no OSM,-22.2646306,-45.7106714,2026-09-22,CTO-SAN-001,43,capacity,99.9,True
+PED-0058,santa-rita,Leste,Via sem nome no OSM,-22.2488842,-45.6869164,2026-09-16,CTO-SAN-019,294,capacity,99.9,True
+PED-0059,santa-rita,Sul,Alameda José Cleto Duarte,-22.2541813,-45.7047785,2026-09-07,CTO-SAN-010,54,capacity,99.9,True
+PED-0060,santa-rita,Sul,Rua Henrique de Faria,-22.2597022,-45.6959564,2026-09-23,CTO-SAN-005,132,survey,99.9,True
+PED-0061,santa-rita,Leste,Rua D,-22.2473531,-45.696282,2026-09-08,CTO-SAN-020,69,survey,99.9,True
+PED-0062,santa-rita,Leste,Via sem nome no OSM,-22.2668652,-45.688743,2026-10-13,CTO-SAN-018,1100,outside,99.9,True
+PED-0063,santa-rita,Oeste,Rua Pedro Seda,-22.2475284,-45.7195867,2026-09-06,CTO-SAN-012,101,survey,99.9,True
+PED-0064,santa-rita,Leste,Rua Dante Volpato,-22.2485702,-45.6978705,2026-10-16,CTO-SAN-020,200,survey,99.9,True
+PED-0065,santa-rita,Sul,Rua Victor Manoel Magalhães,-22.2596417,-45.7125742,2026-10-01,CTO-SAN-009,263,incident,99.9,True
+PED-0066,santa-rita,Sul,Rua José Moreira da Silva,-22.2572106,-45.7017784,2026-10-07,CTO-SAN-015,179,survey,99.9,True
+PED-0067,santa-rita,Sul,Rua Maria Theresa Capistrano Carneiro,-22.2576379,-45.6969204,2026-10-05,CTO-SAN-005,178,survey,99.9,True
+PED-0068,santa-rita,Leste,Avenida Francisco Moreira Bilac Pinto,-22.2566134,-45.6935575,2026-10-16,CTO-SAN-018,182,survey,99.9,True
+PED-0069,santa-rita,Norte,Rua Frederico Adami,-22.2455972,-45.7068791,2026-09-04,CTO-SAN-014,249,survey,99.9,True
+PED-0070,santa-rita,Sul,Rua Abrahão Elias Kallas,-22.2616616,-45.6945274,2026-09-20,CTO-SAN-005,381,outside,99.9,True
+PED-0071,santa-rita,Oeste,Rua Capitão Vicente Ribeiro do Vale,-22.2475961,-45.7169592,2026-10-16,CTO-SAN-012,370,outside,99.9,True
+PED-0072,santa-rita,Sul,Rua Assad Baracat,-22.2610623,-45.6970929,2026-09-24,CTO-SAN-005,204,survey,99.9,True
+PED-0073,itajuba,Sul,Rua Vargem Grande,-22.4379423,-45.4527985,2026-09-06,CTO-ITA-001,0,capacity,99.9,True
+PED-0074,itajuba,Oeste,Rua Doutor Francisco Masseli,-22.4254115,-45.4564717,2026-10-02,CTO-ITA-016,230,survey,99.9,True
+PED-0075,itajuba,Norte,Via sem nome no OSM,-22.4081055,-45.4465424,2026-09-26,CTO-ITA-013,174,survey,99.9,True
+PED-0076,itajuba,Oeste,Rua Geraldino Campista,-22.4387294,-45.4704501,2026-10-14,CTO-ITA-006,158,survey,99.9,True
+PED-0077,itajuba,Oeste,Rua Ana Campos Gonçalves,-22.4405664,-45.4677638,2026-10-07,CTO-ITA-006,436,outside,99.9,True
+PED-0078,itajuba,Norte,Avenida BPS,-22.4145179,-45.4540055,2026-09-15,CTO-ITA-010,608,outside,99.9,True
+PED-0079,itajuba,Oeste,Rua Antônio Lisboa,-22.4133777,-45.4691757,2026-09-11,CTO-ITA-019,1641,outside,99.9,True
+PED-0080,itajuba,Leste,Via sem nome no OSM,-22.4296316,-45.4368868,2026-09-06,CTO-ITA-002,147,survey,99.9,True
+PED-0081,itajuba,Leste,Avenida BPS,-22.4149329,-45.4427073,2026-09-17,CTO-ITA-004,165,survey,99.9,True
+PED-0082,itajuba,Oeste,Via sem nome no OSM,-22.4324289,-45.4661652,2026-09-29,CTO-ITA-017,23,survey,99.9,True
+PED-0083,itajuba,Oeste,Rua Barão do Rio Branco,-22.4283421,-45.4604032,2026-10-01,CTO-ITA-016,296,survey,99.9,True
+PED-0084,itajuba,Leste,Via sem nome no OSM,-22.4205518,-45.44077,2026-10-07,CTO-ITA-012,470,outside,99.9,True
+PED-0085,itajuba,Oeste,Rua Oswaldo Seabra,-22.4211872,-45.4559447,2026-10-10,CTO-ITA-022,255,survey,99.9,True
+PED-0086,itajuba,Leste,Avenida Doutor Gerson Dias,-22.4116611,-45.4364197,2026-09-14,CTO-ITA-024,73,survey,99.9,True
+PED-0087,itajuba,Leste,Avenida BPS,-22.4153428,-45.4417817,2026-10-01,CTO-ITA-004,59,survey,99.9,True
+PED-0088,itajuba,Leste,Vila Clarimundo Dias de Moura,-22.4294507,-45.4380404,2026-09-24,CTO-ITA-002,31,survey,99.9,True
+PED-0089,itajuba,Norte,Rua Dona Zezé,-22.4132509,-45.4660486,2026-09-19,CTO-ITA-021,1374,outside,99.9,True
+PED-0090,itajuba,Sul,Rua Flamino Miranda,-22.4276448,-45.4513936,2026-10-13,CTO-ITA-023,186,survey,99.9,True
+PED-0091,itajuba,Oeste,Via sem nome no OSM,-22.4186775,-45.4728109,2026-10-18,CTO-ITA-019,1360,outside,99.9,True
+PED-0092,itajuba,Leste,Praça Duque de Caxias,-22.4293242,-45.4375421,2026-09-30,CTO-ITA-002,84,survey,99.9,True
+PED-0093,itajuba,Oeste,Travessa Smart,-22.424766,-45.4708617,2026-09-14,CTO-ITA-019,830,outside,99.9,True
+PED-0094,itajuba,Oeste,Rua Feliciano Rodrigues Simões,-22.420308,-45.4692686,2026-09-24,CTO-ITA-019,977,outside,99.9,True
+PED-0095,itajuba,Leste,Vila Costa Manso,-22.4288608,-45.436168,2026-09-03,CTO-ITA-002,234,survey,99.9,True
+PED-0096,itajuba,Norte,Via sem nome no OSM,-22.4199673,-45.4518671,2026-10-02,CTO-ITA-010,70,capacity,99.9,True
+PED-0097,itajuba,Sul,Rua Aurélio Correalle,-22.4411628,-45.4388316,2026-09-16,CTO-ITA-009,238,incident,99.9,True
+PED-0098,itajuba,Sul,Rua Orlando Mohallem,-22.4366587,-45.4556785,2026-09-05,CTO-ITA-001,329,capacity,99.9,True
+PED-0099,itajuba,Oeste,Rua Dona Joaquina Dias,-22.4302245,-45.4628306,2026-09-15,CTO-ITA-005,282,survey,99.9,True
+PED-0100,itajuba,Sul,Avenida Doutor Antônio Braga Filho,-22.430711,-45.4507667,2026-09-17,CTO-ITA-023,486,outside,99.9,True
+PED-0101,itajuba,Norte,Rua Deputado Luiz Fernando Faria Azevedo,-22.4144904,-45.4548366,2026-10-18,CTO-ITA-010,652,outside,99.9,True
+PED-0102,itajuba,Leste,Rua José Joaquim,-22.4262927,-45.4464955,2026-09-10,CTO-ITA-008,321,survey,99.9,True
+PED-0103,itajuba,Oeste,Rua Professor Carmo Cascardo,-22.4287158,-45.4629238,2026-09-12,CTO-ITA-019,186,capacity,99.9,True
+PED-0104,itajuba,Sul,Rua Desembargador Aureliano,-22.4361821,-45.4546016,2026-09-17,CTO-ITA-001,270,capacity,99.9,True
+PED-0105,itajuba,Oeste,Praça Doutor José Bráz,-22.4236846,-45.4602677,2026-09-29,CTO-ITA-022,341,survey,99.9,True
+PED-0106,itajuba,Sul,Praça Professor Mário Maia,-22.4272995,-45.4519566,2026-10-10,CTO-ITA-023,117,survey,99.9,True
+PED-0107,itajuba,Sul,Estrada da Torre,-22.4420108,-45.4396076,2026-09-23,CTO-ITA-009,325,incident,99.9,True
+PED-0108,itajuba,Sul,Rua Arthur Bombeiro,-22.4283278,-45.4510564,2026-09-23,CTO-ITA-023,258,survey,99.9,True
+PED-0109,vila-velha,Norte,Ponte Deputado Darcy Castello de Mendonça,-20.3302688,-40.2835125,2026-09-25,CTO-VIL-001,0,capacity,99.9,True
+PED-0110,vila-velha,Oeste,Rua José Marques de Vasconcelos,-20.3512246,-40.2997358,2026-10-12,CTO-VIL-017,676,outside,99.9,True
+PED-0111,vila-velha,Oeste,Rua Francisco Chagas,-20.3363499,-40.3022745,2026-10-12,CTO-VIL-018,134,survey,99.9,True
+PED-0112,vila-velha,Norte,Rua João Folegati,-20.331747,-40.2964226,2026-09-10,CTO-VIL-013,8,survey,99.9,True
+PED-0113,vila-velha,Oeste,Rua Cristóvão Colombo,-20.3427647,-40.3023496,2026-09-09,CTO-VIL-025,250,survey,99.9,True
+PED-0114,vila-velha,Sul,Avenida Luciano das Neves,-20.3503351,-40.2953316,2026-10-15,CTO-VIL-014,393,outside,99.9,True
+PED-0115,vila-velha,Oeste,Via sem nome no OSM,-20.3570809,-40.2983764,2026-09-14,CTO-VIL-017,699,outside,99.9,True
+PED-0116,vila-velha,Oeste,Rua Joaquim Nabuco,-20.3387734,-40.3027418,2026-09-21,CTO-VIL-003,133,survey,99.9,True
+PED-0117,vila-velha,Norte,Rua Bernardo Shineider,-20.328178,-40.2927065,2026-09-11,CTO-VIL-028,243,capacity,99.9,True
+PED-0118,vila-velha,Oeste,Rua Maria Valadares,-20.3322454,-40.3020069,2026-10-06,CTO-VIL-016,247,survey,99.9,True
+PED-0119,vila-velha,Oeste,Rua Gonçalves Ledo,-20.3397354,-40.3028157,2026-09-25,CTO-VIL-002,130,survey,99.9,True
+PED-0120,vila-velha,Sul,Rua Mário Almeida,-20.344041,-40.2902737,2026-09-28,CTO-VIL-019,370,outside,99.9,True
+PED-0121,vila-velha,Oeste,Via sem nome no OSM,-20.3447451,-40.3036877,2026-10-12,CTO-VIL-004,17,survey,99.9,True
+PED-0122,vila-velha,Norte,Rua Anésio Alvarenga,-20.3303768,-40.2832538,2026-10-17,CTO-VIL-001,30,capacity,99.9,True
+PED-0123,vila-velha,Oeste,Rua Sinval Moraes,-20.3419121,-40.2919722,2026-10-03,CTO-VIL-026,236,survey,99.9,True
+PED-0124,vila-velha,Oeste,Rua Tancredo Neves,-20.3510991,-40.3008041,2026-10-18,CTO-VIL-017,604,outside,99.9,True
+PED-0125,vila-velha,Sul,Travessa Independente,-20.3486782,-40.2880048,2026-09-26,CTO-VIL-011,219,survey,99.9,True
+PED-0126,vila-velha,Oeste,Rua Henrique Laranja,-20.3398347,-40.297574,2026-09-23,CTO-VIL-008,104,survey,99.9,True
+PED-0127,vila-velha,Norte,Rua Coronel Sodré,-20.3346415,-40.2953352,2026-09-05,CTO-VIL-006,196,survey,99.9,True
+PED-0128,vila-velha,Norte,Rua João Folegati,-20.3305404,-40.2966875,2026-10-17,CTO-VIL-013,136,survey,99.9,True
+PED-0129,vila-velha,Oeste,Avenida Vista Linda,-20.327565,-40.3053711,2026-09-20,CTO-VIL-027,373,outside,99.9,True
+PED-0130,vila-velha,Oeste,Rua Antônio Athaíde,-20.3379218,-40.2921367,2026-09-16,CTO-VIL-026,215,survey,99.9,True
+PED-0131,vila-velha,Sul,Rua Mário Almeida,-20.3441447,-40.2900758,2026-10-16,CTO-VIL-019,355,outside,99.9,True
+PED-0132,vila-velha,Leste,Avenida Champagnat,-20.3364997,-40.2883522,2026-09-27,CTO-VIL-030,426,outside,99.9,True
+PED-0133,vila-velha,Leste,Rua João Pessoa de Matos,-20.3328258,-40.2857922,2026-09-23,CTO-VIL-030,312,survey,99.9,True
+PED-0134,vila-velha,Sul,Avenida Jair de Andrade,-20.3519564,-40.286483,2026-09-16,CTO-VIL-024,319,survey,99.9,True
+PED-0135,vila-velha,Leste,Rua Dyonizio Ruy,-20.3300998,-40.2751552,2026-09-04,CTO-VIL-009,261,incident,99.9,True
+PED-0136,vila-velha,Oeste,Rua Maria Amália,-20.3349744,-40.3011766,2026-09-03,CTO-VIL-018,173,survey,99.9,True
+PED-0137,vila-velha,Norte,Rua Angelina Martins Leal,-20.3223826,-40.2768941,2026-10-13,CTO-VIL-022,190,survey,99.9,True
+PED-0138,vila-velha,Leste,Avenida Doutor Olívio Lira,-20.3389163,-40.2858965,2026-09-18,CTO-VIL-007,354,outside,99.9,True
+PED-0139,vila-velha,Oeste,Rua Ilha dos Ayres,-20.3373529,-40.3001071,2026-10-03,CTO-VIL-018,132,survey,99.9,True
+PED-0140,vila-velha,Norte,Rua Vinte e Três de Maio,-20.3315911,-40.2939959,2026-10-17,CTO-VIL-006,181,survey,99.9,True
+PED-0141,vila-velha,Oeste,Rua Arlindo Alcantara,-20.3388513,-40.2940618,2026-10-15,CTO-VIL-026,201,survey,99.9,True
+PED-0142,vila-velha,Oeste,Avenida Comissário José Dantas de Mello,-20.3526228,-40.2988719,2026-10-03,CTO-VIL-017,670,outside,99.9,True
+PED-0143,vila-velha,Oeste,Rua Rio Preto,-20.3395551,-40.3019949,2026-09-03,CTO-VIL-002,78,survey,99.9,True
+PED-0144,vila-velha,Sul,Avenida Professora Francelina Carneiro Setubal,-20.347238,-40.2937002,2026-10-06,CTO-VIL-014,10,survey,99.9,True
+PED-0145,vitoria,Leste,Alameda Doutor Carlito Von Schilgen,-20.3029296,-40.2930224,2026-09-28,CTO-VIT-001,0,capacity,99.9,True
+PED-0146,vitoria,Norte,Via sem nome no OSM,-20.2940698,-40.2955943,2026-09-30,CTO-VIT-015,425,outside,99.9,True
+PED-0147,vitoria,Leste,Avenida Américo Buaiz,-20.3065804,-40.2920101,2026-10-13,CTO-VIT-002,268,survey,99.9,True
+PED-0148,vitoria,Oeste,Rua Desembargador José Batalha,-20.3076683,-40.3128705,2026-09-28,CTO-VIT-028,383,outside,99.9,True
+PED-0149,vitoria,Sul,Avenida Marechal Mascarenhas de Moraes,-20.3155268,-40.3018477,2026-10-03,CTO-VIT-021,8,survey,99.9,True
+PED-0150,vitoria,Oeste,Rua Santana Pedro Rodrigues,-20.2911203,-40.3089628,2026-10-02,CTO-VIT-029,270,survey,99.9,True
+PED-0151,vitoria,Oeste,Rua Pedro Lima do Rosário,-20.3083343,-40.3042025,2026-09-07,CTO-VIT-024,252,survey,99.9,True
+PED-0152,vitoria,Leste,Via sem nome no OSM,-20.3019995,-40.2919781,2026-09-06,CTO-VIT-001,150,capacity,99.9,True
+PED-0153,vitoria,Norte,Via sem nome no OSM,-20.2992416,-40.2981936,2026-09-22,CTO-VIT-030,257,survey,99.9,True
+PED-0154,vitoria,Norte,Via sem nome no OSM,-20.2936462,-40.3062747,2026-10-01,CTO-VIT-008,167,survey,99.9,True
+PED-0155,vitoria,Leste,Rua Victor Civita,-20.3121169,-40.286803,2026-09-15,CTO-VIT-006,252,survey,99.9,True
+PED-0156,vitoria,Oeste,Rua José Barroso,-20.3053703,-40.3051614,2026-10-12,CTO-VIT-024,94,survey,99.9,True
+PED-0157,vitoria,Oeste,Via sem nome no OSM,-20.3119647,-40.3061118,2026-09-10,CTO-VIT-017,206,survey,99.9,True
+PED-0158,vitoria,Sul,Rua Marília de Resende Scarton Coutinho,-20.3142071,-40.2877722,2026-09-27,CTO-VIT-007,106,survey,99.9,True
+PED-0159,vitoria,Sul,Via sem nome no OSM,-20.3099712,-40.2933036,2026-09-28,CTO-VIT-020,37,survey,99.9,True
+PED-0160,vitoria,Oeste,Via sem nome no OSM,-20.3116445,-40.3045098,2026-09-04,CTO-VIT-017,269,survey,99.9,True
+PED-0161,vitoria,Leste,Rua Renato Nascimento Daher Carneiro,-20.3102489,-40.2847784,2026-10-04,CTO-VIT-006,65,survey,99.9,True
+PED-0162,vitoria,Oeste,Avenida Nossa Senhora da Penha,-20.3012058,-40.2987528,2026-10-13,CTO-VIT-003,193,survey,99.9,True
+PED-0163,vitoria,Norte,Rua Doutor Ciro Lopes Pereira,-20.2878476,-40.2938611,2026-09-06,CTO-VIT-009,278,incident,99.9,True
+PED-0164,vitoria,Norte,Rua Dona Maria Rosa,-20.2880869,-40.3043921,2026-09-24,CTO-VIT-023,402,outside,99.9,True
+PED-0165,vitoria,Oeste,Escadaria Thiago Santos Corrêa,-20.3020547,-40.3066084,2026-09-10,CTO-VIT-018,177,survey,99.9,True
+PED-0166,vitoria,Sul,Rua Afonso Sarlo,-20.3184378,-40.305115,2026-10-06,CTO-VIT-021,467,outside,99.9,True
+PED-0167,vitoria,Oeste,Rua Waldir Meireles,-20.3053313,-40.3111041,2026-09-14,CTO-VIT-028,194,capacity,99.9,True
+PED-0168,vitoria,Sul,Avenida Américo Buaiz,-20.3131208,-40.2899838,2026-09-29,CTO-VIT-012,200,survey,99.9,True
+PED-0169,vitoria,Oeste,Rua Francisco Rubim,-20.3132607,-40.3077658,2026-09-08,CTO-VIT-004,143,survey,99.9,True
+PED-0170,vitoria,Sul,Ponte Deputado Darcy Castello de Mendonça,-20.316578,-40.2862951,2026-10-14,CTO-VIT-007,343,survey,99.9,True
+PED-0171,vitoria,Oeste,Avenida Robert Kennedy,-20.2969119,-40.3096873,2026-10-16,CTO-VIT-005,255,survey,99.9,True
+PED-0172,vitoria,Sul,Rua Ricardo Hermenn Schorling,-20.305756,-40.298509,2026-10-18,CTO-VIT-016,172,survey,99.9,True
+PED-0173,vitoria,Oeste,Rua Areobaldo Bandeira,-20.2985769,-40.3129376,2026-10-14,CTO-VIT-005,296,survey,99.9,True
+PED-0174,vitoria,Sul,Rua Marília de Resende Scarton Coutinho,-20.3142097,-40.2894301,2026-09-16,CTO-VIT-007,80,survey,99.9,True
+PED-0175,vitoria,Oeste,Rua Areobaldo Bandeira,-20.2994955,-40.3110981,2026-09-17,CTO-VIT-005,104,survey,99.9,True
+PED-0176,vitoria,Oeste,Via sem nome no OSM,-20.295218,-40.3038728,2026-10-16,CTO-VIT-026,198,survey,99.9,True
+PED-0177,vitoria,Sul,Via sem nome no OSM,-20.3050063,-40.2945755,2026-10-02,CTO-VIT-016,247,survey,99.9,True
+PED-0178,vitoria,Oeste,Rua Rosemiro Telles de Sá,-20.2993488,-40.3080069,2026-10-05,CTO-VIT-018,169,survey,99.9,True
+PED-0179,vitoria,Oeste,Via sem nome no OSM,-20.3136064,-40.306274,2026-09-22,CTO-VIT-004,276,survey,99.9,True
+PED-0180,vitoria,Oeste,Via sem nome no OSM,-20.3148503,-40.3114726,2026-10-01,CTO-VIT-010,244,capacity,99.9,True
+PED-0181,serra,Leste,Avenida Paulo Pereira Gomes,-20.1973288,-40.2363714,2026-09-27,CTO-SER-001,0,capacity,99.9,True
+PED-0182,serra,Oeste,Avenida Guarapari,-20.1987664,-40.2602926,2026-09-21,CTO-SER-024,198,survey,99.9,True
+PED-0183,serra,Sul,Rua Carlos Polido,-20.2063088,-40.2499256,2026-09-21,CTO-SER-014,650,outside,99.9,True
+PED-0184,serra,Leste,Via sem nome no OSM,-20.1988142,-40.2327041,2026-10-03,CTO-SER-029,235,survey,99.9,True
+PED-0185,serra,Oeste,Rua Pinho,-20.1875026,-40.2617329,2026-09-14,CTO-SER-019,365,outside,99.9,True
+PED-0186,serra,Sul,Rotatória Argeu Alves da Costa Neto,-20.1947677,-40.2452752,2026-09-10,CTO-SER-016,251,survey,99.9,True
+PED-0187,serra,Oeste,Via sem nome no OSM,-20.1872439,-40.2602578,2026-09-19,CTO-SER-019,319,capacity,99.9,True
+PED-0188,serra,Oeste,Avenida Carolina,-20.1909544,-40.2575808,2026-09-05,CTO-SER-009,295,incident,99.9,True
+PED-0189,serra,Leste,Via sem nome no OSM,-20.191039,-40.2249191,2026-09-22,CTO-SER-008,634,outside,99.9,True
+PED-0190,serra,Oeste,Avenida Norte-Sul,-20.1860101,-40.2524416,2026-09-29,CTO-SER-022,79,survey,99.9,True
+PED-0191,serra,Norte,Rua Joaçaba,-20.1685758,-40.2465047,2026-09-06,CTO-SER-003,723,outside,99.9,True
+PED-0192,serra,Oeste,Avenida Primeira Avenida,-20.1958289,-40.2555334,2026-09-04,CTO-SER-023,209,survey,99.9,True
+PED-0193,serra,Norte,Rua Marabá,-20.1763441,-40.2453465,2026-09-05,CTO-SER-003,157,survey,99.9,True
+PED-0194,serra,Norte,Via sem nome no OSM,-20.1841394,-40.2397851,2026-09-19,CTO-SER-020,18,survey,99.9,True
+PED-0195,serra,Oeste,Via sem nome no OSM,-20.2029688,-40.2586834,2026-09-17,CTO-SER-024,571,outside,99.9,True
+PED-0196,serra,Oeste,Avenida Iriri,-20.1979005,-40.2615546,2026-09-05,CTO-SER-024,301,survey,99.9,True
+PED-0197,serra,Oeste,Via sem nome no OSM,-20.188473,-40.2653016,2026-09-21,CTO-SER-004,359,outside,99.9,True
+PED-0198,serra,Leste,Via sem nome no OSM,-20.1964443,-40.2353796,2026-09-18,CTO-SER-001,143,capacity,99.9,True
+PED-0199,serra,Sul,Avenida Industrial,-20.2053985,-40.2384227,2026-09-10,CTO-SER-025,97,survey,99.9,True
+PED-0200,serra,Leste,Via sem nome no OSM,-20.1935086,-40.2304132,2026-09-21,CTO-SER-010,3,capacity,99.9,True
+PED-0201,serra,Oeste,Via sem nome no OSM,-20.1909752,-40.2625794,2026-10-15,CTO-SER-009,231,incident,99.9,True
+PED-0202,serra,Norte,Avenida Talma Rodrigues Ribeiro,-20.1827884,-40.2358152,2026-10-15,CTO-SER-020,457,outside,99.9,True
+PED-0203,serra,Leste,Via sem nome no OSM,-20.2005902,-40.2344415,2026-09-04,CTO-SER-029,233,survey,99.9,True
+PED-0204,serra,Sul,Beco Esgoto Cesan,-20.2007299,-40.2489039,2026-09-05,CTO-SER-016,631,outside,99.9,True
+PED-0205,serra,Oeste,Via sem nome no OSM,-20.187986,-40.2574518,2026-09-03,CTO-SER-021,235,survey,99.9,True
+PED-0206,serra,Oeste,Rua Santos Dumont,-20.1987274,-40.2582058,2026-10-01,CTO-SER-024,111,survey,99.9,True
+PED-0207,serra,Norte,Rua Goiatuba,-20.1713804,-40.2429317,2026-09-24,CTO-SER-003,517,outside,99.9,True
+PED-0208,serra,Oeste,Rua Thomas Edson,-20.1990995,-40.2555664,2026-09-20,CTO-SER-024,354,outside,99.9,True
+PED-0209,serra,Norte,Avenida Norte-Sul,-20.1746548,-40.2533141,2026-09-08,CTO-SER-012,90,survey,99.9,True
+PED-0210,serra,Oeste,Avenida Primeira Avenida,-20.1959787,-40.2543139,2026-10-18,CTO-SER-023,314,survey,99.9,True
+PED-0211,serra,Oeste,Avenida Monte das Oliveiras,-20.1891378,-40.256303,2026-09-11,CTO-SER-021,163,survey,99.9,True
+PED-0212,serra,Oeste,Avenida Norte-Sul,-20.1878396,-40.2536273,2026-09-13,CTO-SER-021,167,survey,99.9,True
+PED-0213,serra,Sul,Rua Fernando Pessoa,-20.2105637,-40.2480396,2026-10-12,CTO-SER-014,737,outside,99.9,True
+PED-0214,serra,Leste,Via sem nome no OSM,-20.1972089,-40.2319732,2026-09-10,CTO-SER-029,343,survey,99.9,True
+PED-0215,serra,Norte,Avenida Região Sudeste,-20.1722787,-40.2499641,2026-10-02,CTO-SER-012,404,outside,99.9,True
+PED-0216,serra,Leste,Via sem nome no OSM,-20.1974115,-40.2279693,2026-09-29,CTO-SER-028,221,capacity,99.9,True

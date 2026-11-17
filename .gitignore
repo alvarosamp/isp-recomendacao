@@ -1,0 +1,7 @@
+/public/
+/.vercel/
+__pycache__/
+*.pyc
+
+/data/territory-cache/
+data/anatel-cache/*.csv

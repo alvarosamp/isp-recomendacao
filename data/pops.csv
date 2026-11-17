@@ -1,0 +1,7 @@
+id,city_id,name,lat,lng,status,commissioned_at
+POP-POUSO-ALEGRE,pouso-alegre,POP Pouso Alegre,-22.229705,-45.9359921,operational,2025-10-01
+POP-SANTA-RITA,santa-rita,POP Santa Rita do Sapucaí,-22.2523367,-45.7034442,operational,2025-10-01
+POP-ITAJUBA,itajuba,POP Itajubá,-22.4252069,-45.4527193,operational,2025-10-01
+POP-VILA-VELHA,vila-velha,POP Vila Velha,-20.3397327,-40.2893755,operational,2025-10-01
+POP-VITORIA,vitoria,POP Vitória,-20.3021453,-40.29587,operational,2025-10-01
+POP-SERRA,serra,POP Serra,-20.1900034,-40.2442736,operational,2025-10-01

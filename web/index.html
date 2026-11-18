@@ -4,8 +4,8 @@
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#112a30"><title>Urbia Telecom · território conectado</title>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/vendor/leaflet.css"><link rel="stylesheet" href="/style.css?v=help-1"><link rel="stylesheet" href="/inspection.css"><link rel="stylesheet" href="/radar.css"><link rel="stylesheet" href="/planning.css"><link rel="stylesheet" href="/knowledge.css"><link rel="stylesheet" href="/market.css?v=20261102-1"><link rel="stylesheet" href="/leads.css?v=20261117-4"><link rel="stylesheet" href="/crm.css?v=20261117-1">
-  <script defer src="/vendor/leaflet.js"></script><script defer src="/inspection-engine.js"></script><script defer src="/inspection.js"></script><script defer src="/radar.js"></script><script defer src="/planning.js?v=20261020-1"></script><script defer src="/knowledge.js?v=20261020-1"></script><script defer src="/market.js?v=20261102-1"></script><script defer src="/leads.js?v=20261117-3"></script><script defer src="/churn-engine.js?v=20261117-1"></script><script defer src="/churn.js?v=20261117-1"></script><script defer src="/crm-engine.js?v=20261117-1"></script><script defer src="/crm.js?v=20261117-2"></script><script defer src="/app.js?v=20261117-3"></script>
+  <link rel="stylesheet" href="/vendor/leaflet.css"><link rel="stylesheet" href="/style.css?v=help-1"><link rel="stylesheet" href="/inspection.css"><link rel="stylesheet" href="/radar.css"><link rel="stylesheet" href="/planning.css"><link rel="stylesheet" href="/knowledge.css"><link rel="stylesheet" href="/market.css?v=20261102-1"><link rel="stylesheet" href="/leads.css?v=20261118-1"><link rel="stylesheet" href="/crm.css?v=20261117-1">
+  <script defer src="/vendor/leaflet.js"></script><script defer src="/inspection-engine.js"></script><script defer src="/inspection.js"></script><script defer src="/radar.js"></script><script defer src="/planning.js?v=20261020-1"></script><script defer src="/knowledge.js?v=20261020-1"></script><script defer src="/market.js?v=20261102-1"></script><script defer src="/leads.js?v=20261118-1"></script><script defer src="/churn-engine.js?v=20261117-1"></script><script defer src="/churn.js?v=20261117-1"></script><script defer src="/crm-engine.js?v=20261117-1"></script><script defer src="/crm.js?v=20261117-2"></script><script defer src="/app.js?v=20261117-3"></script>
 </head>
 <body>
   <aside class="sidebar">
@@ -142,7 +142,8 @@
         <p id="leads-status" role="status">Abra esta tela para carregar os leads.</p><div id="leads-error" class="planning-error" role="alert" hidden></div>
         <div id="leads-content" hidden>
           <div id="leads-kpis" class="kpis"></div>
-          <div class="panel"><div class="panel-heading"><div><h2>Lista priorizada</h2><p id="leads-caption"></p></div></div><div class="leads-table-wrap"><table class="leads-table"><thead><tr><th scope="col">#</th><th scope="col">Estabelecimento / setor</th><th scope="col">Bairro</th><th scope="col">Porte · idade</th><th scope="col">CNAE</th><th scope="col">Casamento</th></tr></thead><tbody id="leads-body"></tbody></table></div><div class="leads-more"><button class="button" id="leads-more">Mostrar mais</button></div></div>
+          <div class="panel"><div class="panel-heading"><div><h2>Lista priorizada</h2><p id="leads-caption"></p></div></div><div class="leads-table-wrap"><table class="leads-table"><thead><tr><th scope="col">#</th><th scope="col">Estabelecimento / setor</th><th scope="col">Bairro</th><th scope="col">Porte · idade</th><th scope="col">CNAE</th><th scope="col">Casamento</th><th scope="col">Relatório</th></tr></thead><tbody id="leads-body"></tbody></table></div><div class="leads-more"><button class="button" id="leads-more">Mostrar mais</button></div></div>
+          <div class="panel leads-report" id="leads-report" hidden aria-live="polite"></div>
           <details class="panel knowledge-method"><summary>Fonte, pontuação e limites</summary><div id="leads-provenance"></div></details>
         </div>
       </section>

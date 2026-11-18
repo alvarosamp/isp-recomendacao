@@ -6,9 +6,9 @@ Esta opção publica o **protótipo ISP**, não o sistema imobiliário completo.
 
 ## Importação pelo GitHub
 
-1. Na Vercel, escolha **Add New → Project** e importe `alvarosamp/RecomendacaoImobiliaria`.
+1. Na Vercel, escolha **Add New → Project** e importe `alvarosamp/isp-recomendacao`.
 2. Selecione a branch **`codex/urbia-isp-vercel`**. Caso a importação inicialmente use `main`, configure **Settings → Environments → Production → Branch Tracking** para esta branch antes de publicar a versão de produção. Se a primeira tentativa tiver usado `main`, não reutilize esse resultado: faça um novo deploy da branch correta.
-3. Defina **Root Directory = `isp-demo`**. Não selecione a raiz do repositório ou `web`: o projeto precisa da função Python e dos dados demonstrativos. Desmarque **Include source files outside of the Root Directory in the Build Step**, pois este módulo é independente do restante do repositório.
+3. Defina **Root Directory = `.` (raiz)**. Não selecione a raiz do repositório ou `web`: o projeto precisa da função Python e dos dados demonstrativos. Desmarque **Include source files outside of the Root Directory in the Build Step**, pois este módulo é independente do restante do repositório.
 4. Selecione **Framework Preset = Other**. O arquivo `vercel.json` configura o build `python3 build_vercel.py`, saída `public` e a função em `api/plan.py`. Não há instalação de dependências extras; Python 3.12 está indicado em `.python-version`.
 5. **Environment Variables: nenhuma necessária.** Não copie os envs da Hostinger ou do sistema imobiliário. Clique em **Deploy**.
 

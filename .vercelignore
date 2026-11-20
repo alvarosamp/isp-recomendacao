@@ -1,5 +1,5 @@
 # Upload only the ISP runtime, static source, build script and versioned snapshots.
-# Set Root Directory to isp-demo. The parent repository is never the Vercel project root.
+# Deploy from the repository root. Only the runtime, static source and snapshots are uploaded.
 *
 !api
 !api/plan.py
@@ -21,3 +21,4 @@
 !data/territory.json
 !data/regulations.json
 !data/market.json
+!data/leads.json

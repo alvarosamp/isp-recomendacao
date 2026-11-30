@@ -1,9 +1,9 @@
-"""Gera data/bairros.json: domicílios (IBGE CNEFE 2022) e empresas por bairro, perto da rede (fictícia).
+"""Gera data/bairros.json: domicílios (IBGE CNEFE 2022) e empresas por bairro, em quadras de ~100 m; o navegador cruza com a rede.
 Só contagens agregadas. Entradas locais fora do git: CNEFE e CSV privado de empresas."""
-import csv, json, math, unicodedata, zipfile
+import csv, json, unicodedata, zipfile
 from datetime import date
 from pathlib import Path
-from export_hoje import meters, is_person
+from export_hoje import is_person
 
 ROOT = Path(__file__).resolve().parent
 BASE = Path.home() / 'dados_rfb_cnpj'
@@ -20,50 +20,35 @@ def grid(lat, lng):
     return (round(lat / .001), round(lng / .001))
 
 
-def aggregate(city, addresses, ctos, companies):
-    """addresses: [(lat,lng,localidade,é_domicílio)]; companies: [(lat,lng,segmento)] já filtradas."""
-    out, where, near_cache = {}, {}, {}
-    def near(p):
-        g = (round(p[0], 4), round(p[1], 4))
-        if g not in near_cache:
-            near_cache[g] = any(meters(p, c) <= REACH for c in ctos)
-        return near_cache[g]
-    def row(name):
-        return out.setdefault(key(name), {'city_id': city, 'bairro': key(name), 'domicilios': 0, 'domicilios_alcance': 0,
-                                          'comercial_alcance': 0, 'industrial_alcance': 0, '_pts': []})
+def aggregate(city, addresses, companies):
+    """addresses: [(lat,lng,localidade,é_domicílio)]; companies: [(lat,lng,segmento)] já filtradas.
+    Devolve {(bairro, quadra de ~100 m): [soma_lat, soma_lng, n, domicílios, comércio, indústria]}."""
+    cells, where = {}, {}
+    def cell(name, lat, lng):
+        return cells.setdefault((name, grid(lat, lng)), [0, 0, 0, 0, 0, 0])
     for lat, lng, loc, home in addresses:
-        if not key(loc):
+        name = key(loc)
+        if not name:
             continue
-        where.setdefault(grid(lat, lng), key(loc))
+        where.setdefault(grid(lat, lng), name)
         if home:
-            r = row(loc); r['domicilios'] += 1
-            if near((lat, lng)):
-                r['domicilios_alcance'] += 1; r['_pts'].append((lat, lng))
+            c = cell(name, lat, lng)
+            c[0] += lat; c[1] += lng; c[2] += 1; c[3] += 1
     for lat, lng, seg in companies:
-        loc = where.get(grid(lat, lng))
-        if loc and near((lat, lng)):
-            row(loc)[seg + '_alcance'] += 1
-    result = []
-    for r in out.values():
-        pts = r.pop('_pts')
-        if r['domicilios_alcance'] < MIN_HOMES:
-            continue
-        c = (sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts))
-        dist = sorted(meters(c, p) for p in pts)
-        r.update(lat=round(c[0], 4), lng=round(c[1], 4), raio_km=max(0.2, round(dist[int(len(dist) * .9)] / 1000, 1)),
-                 cobertura_pct=round(100 * r['domicilios_alcance'] / r['domicilios']))
-        result.append(r)
-    return result
+        name = where.get(grid(lat, lng))
+        if name:
+            c = cell(name, lat, lng)
+            c[0] += lat; c[1] += lng; c[2] += 1; c[4 if seg == 'comercial' else 5] += 1
+    return cells
 
 
 if __name__ == '__main__':
-    sim = json.loads((ROOT / 'data/simulation.json').read_text(encoding='utf-8'))
     with open(BASE / 'saida/empresas_es_geo.csv', encoding='utf-8') as f:
         comp = {}
         for r in csv.DictReader(f):
             if r['lat'] and r['precisao'] != 'cep' and not r['cnae'].startswith('84') and not is_person(r['razao_social']):
                 comp.setdefault(r['city_id'], []).append((float(r['lat']), float(r['lng']), r['segmento']))
-    rows = []
+    names, cells = [], []
     for city, code in CITIES.items():
         z = zipfile.ZipFile(BASE / f'cnefe/qg_810_endereco_Munic{code}.json.zip')
         feats = json.loads(z.read(next(n for n in z.namelist() if n.endswith('.json'))))['features']
@@ -74,13 +59,15 @@ if __name__ == '__main__':
                 seen.add(p['COD_UNICO_ENDERECO'])
                 lng, lat = f['geometry']['coordinates'][:2]
                 addr.append((lat, lng, p['DSC_LOCALIDADE'], str(p['COD_ESPECIE']) == '1'))
-        ctos = [(c['lat'], c['lng']) for c in sim['ctos'] if c['city_id'] == city]
-        rows += aggregate(city, addr, ctos, comp.get(city, []))
+        index = {}
+        for (name, _), c in sorted(aggregate(city, addr, comp.get(city, [])).items()):
+            if name not in index:
+                index[name] = len(names); names.append([city, name])
+            cells.append([index[name], round(c[0] / c[2], 4), round(c[1] / c[2], 4), c[3], c[4], c[5]])
         print(city, len(addr), flush=True)
-    rows.sort(key=lambda r: (-r['domicilios_alcance'], r['bairro']))
     meta = {'source': 'IBGE CNEFE 2022 × Receita Federal (CNPJ 2026-11)', 'generated_at': date.today().isoformat(),
-            'network_synthetic': True, 'reach_m': REACH,
-            'limitations': ['Rede fictícia: o alcance é ilustrativo.', 'Domicílios do Censo 2022, não assinantes nem demanda.',
-                            'Bairro é a localidade registrada pelo IBGE.', f'Só bairros com {MIN_HOMES} domicílios ou mais ao alcance.']}
-    (ROOT / 'data/bairros.json').write_text(json.dumps({'meta': meta, 'bairros': rows}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
-    print(len(rows), 'bairros')
+            'contacts_removed': True, 'reach_m': REACH, 'min_homes': MIN_HOMES,
+            'limitations': ['Domicílios do Censo 2022, não assinantes nem demanda.', 'Bairro é a localidade registrada pelo IBGE.',
+                            'Contagens agrupadas em quadras de cerca de 100 m.']}
+    (ROOT / 'data/bairros.json').write_text(json.dumps({'meta': meta, 'bairros': names, 'cells': cells}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
+    print(len(names), 'bairros', len(cells), 'quadras')

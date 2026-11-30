@@ -15,3 +15,12 @@ test('csv escapes quotes and spreadsheet formulas', () => {
   assert.ok(out.includes('"\'=X""Y"'));
   assert.ok(out.includes('"-20.1"'));
 });
+
+test('compute counts only cells near the given network', () => {
+  const data = { meta: { reach_m: 300, min_homes: 50 }, bairros: [['serra', 'A'], ['serra', 'B']],
+    cells: [[0, -20.1, -40.2, 60, 4, 1], [0, -20.15, -40.2, 40, 9, 9], [1, -20.1, -40.2, 10, 1, 0]] };
+  const [r, ...rest] = B.compute(data, [{ lat: -20.1005, lng: -40.2 }]);
+  assert.strictEqual(rest.length, 0);
+  assert.deepStrictEqual([r.bairro, r.domicilios, r.domicilios_alcance, r.comercial_alcance, r.cobertura_pct, r.raio_km], ['A', 100, 60, 4, 60, 0.2]);
+  assert.deepStrictEqual(B.compute(data, []), []);
+});

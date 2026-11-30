@@ -21,7 +21,7 @@
     if (saved.base) parts.push(`base: ${n(saved.base.length)} empresas`);
     let text = parts.length ? `Carregado — ${parts.join(' · ')}.` : 'Usando a demonstração (rede fictícia).';
     if (saved.ctos && !saved.base) text += ' Atenção: sem a base completa, só aparecem empresas que já estavam perto da rede fictícia.';
-    if (saved.ctos) text += ' A tela Bairros continua com a rede de demonstração.';
+    
     $('import-state').textContent = extra ? `${extra} ${text}` : text;
   }
   async function apply(patch, note) {
@@ -57,6 +57,7 @@
     return cache;
   };
   const db_demo = () => window.demoCtos().map(c => ({ id: c.id, lat: c.lat, lng: c.lng, livres: null }));
+  window.importCtos = () => saved.ctos || window.demoCtos();
   window.importPhone = id => (saved.contatos && saved.contatos[id]) || '';
   window.importHasContacts = () => !!saved.contatos;
   window.importNetworkLabel = () => (saved.ctos ? 'rede do provedor' : 'rede fictícia');

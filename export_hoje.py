@@ -38,6 +38,25 @@ def is_person(razao):
     return bool(re.search(r'\d{11}\s*$', razao)) or bool(re.match(r'^[\d.]{8,}\s', razao))
 
 
+def eligible(r):
+    """Pessoa jurídica com posição confiável, fora da administração pública."""
+    if not r['lat'] or r['precisao'] == 'cep' or r['cnae'].startswith('84') or is_person(r['razao_social']):
+        return False
+    # Empresário individual e MEI têm razão social igual a nome de pessoa: exige forma societária.
+    return bool(re.search(r'\b(LTDA|S/?A|S\.A\.?|EIRELI|CONDOMINIO|ASSOCIACAO|COOPERATIVA|INSTITUTO|FUNDACAO)\b', r['razao_social']))
+
+
+def record(r, dist=None, livres=1):
+    nota, motivos = score(r['porte'], r['cnae'], r['matriz_filial'] == 'FILIAL', dist or 0, livres)
+    if dist is None:
+        motivos = [m for m in motivos if not m['texto'].endswith('da rede')]
+        nota = sum(m['pts'] for m in motivos)
+    return {'id': r['cnpj'], 'city_id': r['city_id'], 'segmento': r['segmento'],
+            'nome': r['nome_fantasia'].strip() or r['razao_social'].strip(), 'cnpj': r['cnpj'],
+            'cnae_descricao': r['cnae_descricao'], 'porte': r['porte'], 'bairro': r['bairro'].strip(),
+            'lat': float(r['lat']), 'lng': float(r['lng']), 'nota': nota, 'motivos': motivos}
+
+
 def build(rows, sim):
     used = {}
     for c in sim['clients']:
@@ -48,11 +67,7 @@ def build(rows, sim):
         ctos.setdefault(c['city_id'], []).append(c)
     groups = {}
     for r in rows:
-        cnae = r['cnae']
-        if not r['lat'] or r['precisao'] == 'cep' or cnae.startswith('84') or is_person(r['razao_social']):
-            continue
-        # Empresário individual e MEI aparecem como ME com razão social igual a nome de pessoa: exige forma societária.
-        if not re.search(r'\b(LTDA|S/?A|S\.A\.?|EIRELI|CONDOMINIO|ASSOCIACAO|COOPERATIVA|INSTITUTO|FUNDACAO)\b', r['razao_social']):
+        if not eligible(r):
             continue
         p = (float(r['lat']), float(r['lng']))
         near = min(((meters(p, (c['lat'], c['lng'])), c) for c in ctos.get(r['city_id'], [])), key=lambda t: t[0], default=None)
@@ -60,13 +75,9 @@ def build(rows, sim):
             continue
         dist, cto = round(near[0]), near[1]
         livres = cto.get('capacity', 16) - used.get(cto['id'], 0)
-        nota, motivos = score(r['porte'], cnae, r['matriz_filial'] == 'FILIAL', dist, livres)
-        groups.setdefault((r['city_id'], r['segmento']), []).append({
-            'id': r['cnpj'], 'city_id': r['city_id'], 'segmento': r['segmento'],
-            'nome': r['nome_fantasia'].strip() or r['razao_social'].strip(), 'cnpj': r['cnpj'],
-            'cnae_descricao': r['cnae_descricao'], 'porte': r['porte'], 'bairro': r['bairro'].strip(),
-            'lat': round(p[0], 3), 'lng': round(p[1], 3), 'dist_m': dist, 'cto_id': cto['id'], 'portas_livres': livres,
-            'nota': nota, 'motivos': motivos})
+        lead = record(r, dist, livres)
+        lead.update(lat=round(p[0], 3), lng=round(p[1], 3), dist_m=dist, cto_id=cto['id'], portas_livres=livres)
+        groups.setdefault((r['city_id'], r['segmento']), []).append(lead)
     leads = []
     for key in sorted(groups):
         leads += sorted(groups[key], key=lambda x: (-x['nota'], x['dist_m'], x['id']))[:PER_GROUP]

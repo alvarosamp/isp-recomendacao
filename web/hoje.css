@@ -16,3 +16,4 @@
 #bairros-section .hoje-layout>*{min-width:0}
 .bairros-table button,.bairros-table button strong{white-space:normal;overflow-wrap:anywhere;max-width:100%}
 @media (max-width:640px){.bairros-table .leads-table th{overflow-wrap:anywhere;letter-spacing:0;text-transform:none}.bairros-table .leads-table th:nth-child(2){width:35%}.bairros-table .leads-table th:nth-child(3){width:23%}.bairros-table .leads-table th:nth-child(4){width:17%}.bairros-table .leads-table th:nth-child(5){width:16%}}
+.hoje-import{padding:10px 14px;margin-bottom:10px;font-size:12px}.hoje-import summary{cursor:pointer;font-weight:600}.hoje-import label{display:block;margin:8px 0}.hoje-import input{display:block;margin-top:4px;max-width:100%}.hoje-import code{overflow-wrap:anywhere}

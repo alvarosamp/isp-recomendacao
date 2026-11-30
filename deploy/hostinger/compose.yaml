@@ -2,7 +2,7 @@
 name: isp-recomendacao
 services:
   web:
-    image: ${ISP_IMAGE:-alvarocareli/isp-recomendacao:20261129}
+    image: ${ISP_IMAGE:-alvarocareli/isp-recomendacao:20261130}
     platform: linux/amd64
     restart: unless-stopped
     read_only: true

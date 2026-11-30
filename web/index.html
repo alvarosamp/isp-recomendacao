@@ -5,17 +5,18 @@
   <meta name="theme-color" content="#112a30"><title>isp-recomendacao · inteligência para provedores</title>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/vendor/leaflet.css"><link rel="stylesheet" href="/style.css?v=help-1"><link rel="stylesheet" href="/inspection.css"><link rel="stylesheet" href="/radar.css"><link rel="stylesheet" href="/planning.css"><link rel="stylesheet" href="/knowledge.css"><link rel="stylesheet" href="/market.css?v=20261102-1"><link rel="stylesheet" href="/leads.css?v=20261118-1"><link rel="stylesheet" href="/crm.css?v=20261117-1"><link rel="stylesheet" href="/hoje.css?v=6">
-  <script defer src="/vendor/leaflet.js"></script><script defer src="/inspection-engine.js"></script><script defer src="/inspection.js"></script><script defer src="/radar.js"></script><script defer src="/planning.js?v=20261020-1"></script><script defer src="/knowledge.js?v=20261020-1"></script><script defer src="/market.js?v=20261102-1"></script><script defer src="/leads.js?v=20261118-1"></script><script defer src="/churn-engine.js?v=20261117-1"></script><script defer src="/churn.js?v=20261117-1"></script><script defer src="/crm-engine.js?v=20261117-1"></script><script defer src="/crm.js?v=20261117-2"></script><script defer src="/import-engine.js?v=1"></script><script defer src="/import-ui.js?v=2"></script><script defer src="/hoje-engine.js?v=1"></script><script defer src="/hoje.js?v=2"></script><script defer src="/bairros.js?v=2"></script><script defer src="/app.js?v=20261129-2"></script>
+  <script defer src="/vendor/leaflet.js"></script><script defer src="/inspection-engine.js"></script><script defer src="/inspection.js"></script><script defer src="/radar.js"></script><script defer src="/planning.js?v=20261020-1"></script><script defer src="/knowledge.js?v=20261020-1"></script><script defer src="/market.js?v=20261130-1"></script><script defer src="/leads.js?v=20261118-1"></script><script defer src="/churn-engine.js?v=20261117-1"></script><script defer src="/churn.js?v=20261117-1"></script><script defer src="/crm-engine.js?v=20261117-1"></script><script defer src="/crm.js?v=20261117-2"></script><script defer src="/import-engine.js?v=1"></script><script defer src="/import-ui.js?v=3"></script><script defer src="/hoje-engine.js?v=1"></script><script defer src="/hoje.js?v=3"></script><script defer src="/bairros.js?v=3"></script><script defer src="/app.js?v=20261130-1"></script>
 </head>
 <body>
   <aside class="sidebar">
     <a class="brand" href="/" aria-label="isp-recomendacao início"><span class="brand-symbol">i<span>·</span></span><span>isp<small>RECOMENDAÇÃO</small></span></a>
-    <div class="provider"><span class="provider-logo">S</span><div>Provedor demo<small>VV · Vitória · Serra · rede simulada</small></div></div>
+    <div class="provider"><span class="provider-logo">ES</span><div>Grande Vitória<small>VV · Vitória · Serra · dados públicos</small></div></div>
     <p class="nav-label">ESPAÇO DE TRABALHO</p>
     <nav aria-label="Navegação principal">
       <button data-view="hoje" class="active"><span data-icon="pin"></span>Hoje</button>
       <button data-view="bairros"><span data-icon="layers"></span>Bairros</button>
-      <details class="nav-more"><summary>Mais ▾</summary>
+      <button data-view="market"><span data-icon="users"></span>Mercado real</button>
+      <div class="nav-demo" hidden>
       <button data-view="overview"><span data-icon="dashboard"></span>Visão geral</button>
       <button data-view="network"><span data-icon="network"></span>Rede e capacidade</button>
       <button data-view="clients"><span data-icon="pin"></span>Instalações</button>
@@ -24,21 +25,21 @@
       <button data-view="radar"><span data-icon="layers"></span>Radar de crescimento</button>
       <button data-view="inspection"><span data-icon="spark"></span>Inspeção ao vivo</button>
       <button data-view="knowledge"><span data-icon="layers"></span>Leis e dados reais</button>
-      <button data-view="market"><span data-icon="users"></span>Mercado real</button>
+      
       <button data-view="churn"><span data-icon="spark"></span>Risco de cancelamento</button>
       <button data-view="crm"><span data-icon="users"></span>CRM comercial</button>
       <button data-view="leads"><span data-icon="pin"></span>Prospecção ES</button>
       <button data-view="help" aria-label="Como usar"><span data-icon="info"></span>Como usar</button>
       <button data-view="sources"><span data-icon="layers"></span>Dados e premissas</button>
-      </details>
+      </div>
     </nav>
-    <div class="sidebar-bottom"><div class="demo-badge"><i></i>AMBIENTE DE SIMULAÇÃO</div><p>Explore uma operação fictícia sobre ruas reais.</p><div class="sidebar-footer">isp-recomendacao · inteligência para provedores<span>Protótipo ISP / v0.1</span></div></div>
+    <div class="sidebar-bottom"><div class="demo-badge"><i></i>DADOS PÚBLICOS</div><p>Receita Federal, IBGE e Anatel.</p><div class="sidebar-footer">isp-recomendacao · inteligência para provedores<span>Protótipo ISP / v0.1</span></div></div>
   </aside>
   <main>
-    <header class="topbar"><div class="breadcrumb">Workspace <span>/</span> <strong id="breadcrumb">Visão geral</strong></div><div class="top-actions"><button class="button help-shortcut" id="open-help">Como usar</button><span class="snapshot"><i></i>Retrato em 18 out. 2026</span><span class="avatar" aria-label="Usuário demonstração">DM</span></div></header>
+    <header class="topbar"><div class="breadcrumb">Workspace <span>/</span> <strong id="breadcrumb">Visão geral</strong></div><div class="top-actions"><button class="button help-shortcut" id="open-help" hidden>Como usar</button><span class="snapshot"><i></i>Receita nov. 2026 · Censo 2022</span></div></header>
     <div class="content">
       <div class="page-heading"><div><div class="eyebrow">INTELIGÊNCIA PARA PROVEDORES</div><h1 id="page-title">Seu território, conectado.</h1><p id="page-subtitle">Entenda onde estão seus clientes, sua rede e as próximas oportunidades.</p></div><button class="button secondary" id="export"><span data-icon="download"></span>Exportar instalações</button></div>
-      <div class="simulation-notice"><span data-icon="info"></span><span><strong>Dados demonstrativos.</strong> Rede, clientes e indicadores operacionais são fictícios. Ruas: OpenStreetMap. Sem conexão com equipamentos reais.</span><button id="see-sources">Ver premissas ↗</button></div>
+      <div class="simulation-notice"><span data-icon="info"></span><span><strong>Dados reais e públicos.</strong> Empresas da Receita Federal, domicílios do IBGE e mercado da Anatel. A rede aparece somente quando você carrega a sua.</span><button id="see-sources" hidden>Ver premissas ↗</button></div>
       <section id="hoje-section" hidden aria-label="Quem abordar hoje">
         <div class="hoje-controls"><select id="hoje-city" aria-label="Cidade"><option value="all">Todas as cidades</option><option value="serra">Serra</option><option value="vila-velha">Vila Velha</option><option value="vitoria">Vitória</option></select><select id="hoje-segment" aria-label="Segmento"><option value="all">Comercial e industrial</option><option value="comercial">Comercial</option><option value="industrial">Industrial</option></select><select id="hoje-status" aria-label="Situação"><option value="abordar">A abordar</option><option value="feitos">Já registrados</option><option value="todos">Todos</option></select></div>
         <details class="panel hoje-import" id="hoje-import"><summary>Usar os dados do provedor</summary>
@@ -170,7 +171,7 @@
         </div>
       </section>
       <section id="market-section" hidden aria-label="Mercado real">
-        <div class="knowledge-intro panel"><span class="eyebrow">DADO REAL · ANATEL · SCM BANDA LARGA FIXA</span><h2>Quem já atua de verdade nestas cidades?</h2><p>Acessos declarados pelas prestadoras à Anatel, por município. Três cidades fazem parte do cenário simulado da Provedor demo, no Sul de Minas; três são comparação de mercado na Grande Vitória (ES). Nenhuma empresa listada aqui foi convertida em concorrente, CTO ou cliente fictício.</p></div>
+        <div class="knowledge-intro panel"><span class="eyebrow">DADO REAL · ANATEL · SCM BANDA LARGA FIXA</span><h2>Quem já atua de verdade nestas cidades?</h2><p>Acessos declarados pelas prestadoras à Anatel, por município.</p></div>
         <div class="knowledge-controls"><div id="market-city-list" class="market-city-list" role="group" aria-label="Cidade do mercado real"></div><button class="button" id="market-export" disabled>Exportar JSON desta cidade</button></div>
         <p id="market-status" role="status">Abra esta tela para carregar os dados da Anatel.</p><div id="market-error" class="planning-error" role="alert" hidden></div>
         <div id="market-content" hidden>
@@ -183,7 +184,7 @@
         </div>
       </section>
       <section id="sources-section" hidden></section>
-      <footer class="page-footer"><span>ISP-RECOMENDAÇÃO <i>·</i> Decisões melhores começam pelo território.</span><span>Simulação determinística · semente 3152501</span></footer>
+      <footer class="page-footer"><span>ISP-RECOMENDAÇÃO <i>·</i> Decisões melhores começam pelo território.</span><span>Fontes: Receita Federal · IBGE · Anatel · OpenStreetMap</span></footer>
     </div>
   </main>
   <div id="toast" role="status" aria-live="polite"></div>

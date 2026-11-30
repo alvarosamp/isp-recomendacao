@@ -24,3 +24,9 @@ test('compute counts only cells near the given network', () => {
   assert.deepStrictEqual([r.bairro, r.domicilios, r.domicilios_alcance, r.comercial_alcance, r.cobertura_pct, r.raio_km], ['A', 100, 60, 4, 60, 0.2]);
   assert.deepStrictEqual(B.compute(data, []), []);
 });
+
+test('without a network the whole neighborhood counts', () => {
+  const data = { meta: { reach_m: 300, min_homes: 50 }, bairros: [['serra', 'A']], cells: [[0, -20.1, -40.2, 60, 4, 1], [0, -20.11, -40.2, 40, 1, 0]] };
+  const [r] = B.compute(data, null);
+  assert.deepStrictEqual([r.domicilios_alcance, r.comercial_alcance, r.cobertura_pct], [100, 5, 100]);
+});

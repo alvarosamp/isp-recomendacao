@@ -1,4 +1,4 @@
-/* Tela "Hoje": quem abordar, perto da rede. Telefones são fictícios na demonstração. */
+/* Tela "Hoje": quem abordar. Distância e telefone só com os arquivos do provedor. */
 'use strict';
 const HOJE_KEY='isp-hoje-v1';
 const HOJE_SEG={comercial:'Comercial',industrial:'Industrial'};
@@ -13,7 +13,7 @@ function initHoje(){
     if(e.target.closest('[data-act="call"]')){
       const tel=importPhone(l.id);
       if(tel)location.href='tel:'+tel.replace(/[^\d+]/g,'');
-      else toast(importHasContacts()?'Sem telefone para esta empresa no arquivo de contatos.':'Demonstração: o telefone (27) 0000-0000 é fictício. Carregue os contatos do provedor.');
+
     }
     if(e.target.closest('[data-act="map"]')&&hojeMap){hojeMap.setView([l.lat,l.lng],17);$('hoje-map').scrollIntoView({behavior:'smooth',block:'center'});}
     if(e.target.closest('[data-act="save"]')){
@@ -47,14 +47,14 @@ function renderHoje(fit=false){
   if(!hojeData)return;
   const rows=HojeEngine.filter(importLeads(hojeData.leads),{city:$('hoje-city').value,segment:$('hoje-segment').value,status:$('hoje-status').value},hojeState);
   const shown=rows.slice(0,hojeLimit);
-  $('hoje-status-line').textContent=`${n(rows.length)} empresas perto da rede (${importNetworkLabel()}) · ordem pela nota`;
+  $('hoje-status-line').textContent=`${n(rows.length)} empresas${importNetworkLabel()?' perto da '+importNetworkLabel():''} · ordem pela nota`;
   $('hoje-list').innerHTML=shown.map((l,i)=>{
     const s=hojeState[l.id],route='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(`${l.lat},${l.lng}`);
     return `<article class="hoje-card panel" data-hoje="${escapeHTML(l.id)}">
-    <header><b class="hoje-rank">${i+1}</b><div><h3>${escapeHTML(l.nome)}</h3><small>${HOJE_SEG[l.segmento]} · ${escapeHTML(l.bairro||'sem bairro')}, ${hojeCity(l.city_id)} · ${n(l.dist_m)} m da rede · ${l.portas_livres==null?'portas não informadas':l.portas_livres>0?n(l.portas_livres)+(l.portas_livres===1?' porta livre':' portas livres'):'sem porta livre'}</small></div><span class="hoje-score">${l.nota} pts</span></header>
+    <header><b class="hoje-rank">${i+1}</b><div><h3>${escapeHTML(l.nome)}</h3><small>${HOJE_SEG[l.segmento]} · ${escapeHTML(l.bairro||'sem bairro')}, ${hojeCity(l.city_id)} · ${l.dist_m==null?(l.desde?'desde '+escapeHTML(l.desde):''):n(l.dist_m)+' m da rede · '+(l.portas_livres==null?'portas não informadas':l.portas_livres>0?n(l.portas_livres)+(l.portas_livres===1?' porta livre':' portas livres'):'sem porta livre')}</small></div><span class="hoje-score">${l.nota} pts</span></header>
     <p>${escapeHTML(l.cnae_descricao||'')}${importPhone(l.id)?' · '+escapeHTML(importPhone(l.id)):''}</p>
     <ul>${l.motivos.map(m=>`<li class="${m.pts<0?'neg':''}">${m.pts>0?'+':''}${m.pts} ${escapeHTML(m.texto)}</li>`).join('')}</ul>
-    <div class="hoje-actions"><button class="button" data-act="call">Ligar</button><a class="button" href="${route}" target="_blank" rel="noopener">Rota</a><button class="button" data-act="map">Ver no mapa</button></div>
+    <div class="hoje-actions">${importPhone(l.id)?'<button class="button" data-act="call">Ligar</button>':''}<a class="button" href="${route}" target="_blank" rel="noopener">Rota</a><button class="button" data-act="map">Ver no mapa</button></div>
     <div class="hoje-result"><select aria-label="Resultado"><option value="">Resultado…</option>${Object.entries(HojeEngine.RESULTS).map(([k,v])=>`<option value="${k}" ${s&&s.result===k?'selected':''}>${v}</option>`).join('')}</select><label>Próximo contato <input type="date" value="${escapeHTML(s&&s.next||'')}"></label><button class="button" data-act="save">Salvar</button></div>
     </article>`;}).join('')||'<p class="empty">Nenhuma empresa para estes filtros.</p>';
   $('hoje-more').hidden=rows.length<=hojeLimit;
@@ -63,4 +63,3 @@ function renderHoje(fit=false){
   if(fit&&shown.length)hojeMap.fitBounds(shown.map(l=>[l.lat,l.lng]),{padding:[30,30],maxZoom:15});
 }
 
-window.demoCtos=()=>db.ctos.filter(c=>OPERATOR.cities.includes(c.city_id));

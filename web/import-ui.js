@@ -19,8 +19,8 @@
     if (saved.ctos) parts.push(`rede: ${n(saved.ctos.length)} pontos`);
     if (saved.contatos) parts.push(`contatos: ${n(Object.keys(saved.contatos).length)}`);
     if (saved.base) parts.push(`base: ${n(saved.base.length)} empresas`);
-    let text = parts.length ? `Carregado — ${parts.join(' · ')}.` : 'Usando a demonstração (rede fictícia).';
-    if (saved.ctos && !saved.base) text += ' Atenção: sem a base completa, só aparecem empresas que já estavam perto da rede fictícia.';
+    let text = parts.length ? `Carregado — ${parts.join(' · ')}.` : 'Sem rede carregada: a lista usa só dados públicos, sem distância nem portas.';
+    if (saved.ctos && !saved.base) text += ' Atenção: sem a base completa, a distância é calculada só para as empresas publicadas no site.';
     
     $('import-state').textContent = extra ? `${extra} ${text}` : text;
   }
@@ -44,21 +44,17 @@
     read('import-rede', async (text, name) => { const r = ImportEngine.parseRede(text, name); await apply({ ctos: r.ctos }, r.ignoradas ? `${n(r.ignoradas)} linhas sem coordenada válida foram ignoradas.` : ''); });
     read('import-contatos', async text => apply({ contatos: ImportEngine.parseContatos(text) }));
     read('import-base', async text => apply({ base: ImportEngine.parseBase(text) }));
-    $('import-clear').onclick = () => apply({ ctos: null, contatos: null, base: null }, 'Dados do provedor apagados deste navegador.');
+    $('import-clear').onclick = () => apply({ ctos: null, contatos: null, base: null }, 'Arquivos do provedor apagados deste navegador.');
   };
   window.importReady = () => ready || (ready = restore());
   // Sem rede própria, a base completa é cruzada com a rede de demonstração.
   window.importLeads = demo => {
-    if (!saved.ctos && !saved.base) return demo;
-    if (!cache) {
-      const ctos = saved.ctos || db_demo();
-      cache = ImportEngine.applyNetwork(saved.base || demo, ctos);
-    }
+    if (!saved.ctos) return saved.base || demo;
+    if (!cache) cache = ImportEngine.applyNetwork(saved.base || demo, saved.ctos);
     return cache;
   };
-  const db_demo = () => window.demoCtos().map(c => ({ id: c.id, lat: c.lat, lng: c.lng, livres: null }));
-  window.importCtos = () => saved.ctos || window.demoCtos();
+  window.importCtos = () => saved.ctos || null;
   window.importPhone = id => (saved.contatos && saved.contatos[id]) || '';
   window.importHasContacts = () => !!saved.contatos;
-  window.importNetworkLabel = () => (saved.ctos ? 'rede do provedor' : 'rede fictícia');
+  window.importNetworkLabel = () => (saved.ctos ? 'rede do provedor' : '');
 })();

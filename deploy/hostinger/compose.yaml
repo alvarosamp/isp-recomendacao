@@ -1,12 +1,10 @@
-# isp-recomendacao isolado: projeto, rede e porta próprios. Não usa volumes nem toca em outras stacks.
+# isp-recomendacao isolado: projeto próprio, sem porta publicada (só HTTPS pelo Traefik). Não usa volumes nem toca em outras stacks.
 name: isp-recomendacao
 services:
   web:
     image: ${ISP_IMAGE:-alvarocareli/isp-recomendacao:20261129}
     platform: linux/amd64
     restart: unless-stopped
-    ports:
-      - "${ISP_PUBLIC_PORT:-18090}:8080"
     read_only: true
     tmpfs:
       - /tmp:size=16m,mode=1777
@@ -17,3 +15,15 @@ services:
     logging:
       driver: json-file
       options: {max-size: "10m", max-file: "3"}
+    # HTTPS pelo Traefik que já roda na VPS (rede externa traefik-proxy).
+    networks: [default, traefik-proxy]
+    labels:
+      - traefik.enable=true
+      - traefik.docker.network=traefik-proxy
+      - traefik.http.routers.isp-recomendacao.rule=Host(`${ISP_HOST:-isp-recomendacao.srv1934808.hstgr.cloud}`)
+      - traefik.http.routers.isp-recomendacao.entrypoints=websecure
+      - traefik.http.routers.isp-recomendacao.tls.certresolver=letsencrypt
+      - traefik.http.services.isp-recomendacao.loadbalancer.server.port=8080
+networks:
+  traefik-proxy:
+    external: true

@@ -1,9 +1,9 @@
 # Subir na Hostinger sem tocar no que já existe
 
-1. Publicar a imagem (uma vez, no computador): `docker buildx build --platform linux/amd64 -t alvarocareli/isp-recomendacao:20261129 --push .`
-2. No Docker Manager, criar um projeto **novo** chamado `isp-recomendacao` e colar `compose.yaml`. Não editar os projetos existentes.
-3. Antes do deploy, conferir que a porta 18090 está livre. Se não estiver, definir `ISP_PUBLIC_PORT`.
-4. Liberar só essa porta no firewall e abrir `http://IP_DA_VPS:18090`.
+No ar em https://isp-recomendacao.srv1934808.hstgr.cloud
 
-Sem HTTPS nem login: serve para demonstração. Sem HTTPS, os arquivos importados continuam só no navegador.
-Para desfazer: apagar apenas o projeto `isp-recomendacao`.
+1. Publicar a imagem com uma tag nova: `docker buildx build --platform linux/amd64 -t alvarocareli/isp-recomendacao:AAAAMMDD --push .`
+2. No Docker Manager, atualizar **somente** o projeto `isp-recomendacao` com `compose.yaml` (ajustando a tag em `ISP_IMAGE`).
+3. O Traefik que já roda na VPS (rede `traefik-proxy`) atende o endereço em `ISP_HOST` e emite o certificado. Nenhuma porta é publicada.
+
+Sem login: serve para demonstração. Para desfazer: apagar apenas o projeto `isp-recomendacao`.

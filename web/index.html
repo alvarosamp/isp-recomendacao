@@ -4,8 +4,8 @@
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#112a30"><title>isp-recomendacao · inteligência para provedores</title>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/vendor/leaflet.css"><link rel="stylesheet" href="/style.css?v=help-1"><link rel="stylesheet" href="/inspection.css"><link rel="stylesheet" href="/radar.css"><link rel="stylesheet" href="/planning.css"><link rel="stylesheet" href="/knowledge.css"><link rel="stylesheet" href="/market.css?v=20261102-1"><link rel="stylesheet" href="/leads.css?v=20261118-1"><link rel="stylesheet" href="/crm.css?v=20261117-1">
-  <script defer src="/vendor/leaflet.js"></script><script defer src="/inspection-engine.js"></script><script defer src="/inspection.js"></script><script defer src="/radar.js"></script><script defer src="/planning.js?v=20261020-1"></script><script defer src="/knowledge.js?v=20261020-1"></script><script defer src="/market.js?v=20261102-1"></script><script defer src="/leads.js?v=20261118-1"></script><script defer src="/churn-engine.js?v=20261117-1"></script><script defer src="/churn.js?v=20261117-1"></script><script defer src="/crm-engine.js?v=20261117-1"></script><script defer src="/crm.js?v=20261117-2"></script><script defer src="/app.js?v=20261117-3"></script>
+  <link rel="stylesheet" href="/vendor/leaflet.css"><link rel="stylesheet" href="/style.css?v=help-1"><link rel="stylesheet" href="/inspection.css"><link rel="stylesheet" href="/radar.css"><link rel="stylesheet" href="/planning.css"><link rel="stylesheet" href="/knowledge.css"><link rel="stylesheet" href="/market.css?v=20261102-1"><link rel="stylesheet" href="/leads.css?v=20261118-1"><link rel="stylesheet" href="/crm.css?v=20261117-1"><link rel="stylesheet" href="/hoje.css?v=2">
+  <script defer src="/vendor/leaflet.js"></script><script defer src="/inspection-engine.js"></script><script defer src="/inspection.js"></script><script defer src="/radar.js"></script><script defer src="/planning.js?v=20261020-1"></script><script defer src="/knowledge.js?v=20261020-1"></script><script defer src="/market.js?v=20261102-1"></script><script defer src="/leads.js?v=20261118-1"></script><script defer src="/churn-engine.js?v=20261117-1"></script><script defer src="/churn.js?v=20261117-1"></script><script defer src="/crm-engine.js?v=20261117-1"></script><script defer src="/crm.js?v=20261117-2"></script><script defer src="/hoje-engine.js?v=1"></script><script defer src="/hoje.js?v=1"></script><script defer src="/app.js?v=20261129-1"></script>
 </head>
 <body>
   <aside class="sidebar">
@@ -13,7 +13,9 @@
     <div class="provider"><span class="provider-logo">S</span><div>Provedor demo<small>VV · Vitória · Serra · rede simulada</small></div></div>
     <p class="nav-label">ESPAÇO DE TRABALHO</p>
     <nav aria-label="Navegação principal">
-      <button data-view="overview" class="active"><span data-icon="dashboard"></span>Visão geral</button>
+      <button data-view="hoje" class="active"><span data-icon="pin"></span>Hoje</button>
+      <details class="nav-more"><summary>Mais ▾</summary>
+      <button data-view="overview"><span data-icon="dashboard"></span>Visão geral</button>
       <button data-view="network"><span data-icon="network"></span>Rede e capacidade</button>
       <button data-view="clients"><span data-icon="pin"></span>Instalações</button>
       <button data-view="opportunities"><span data-icon="spark"></span>Oportunidades<span class="nav-dot"></span></button>
@@ -27,6 +29,7 @@
       <button data-view="leads"><span data-icon="pin"></span>Prospecção ES</button>
       <button data-view="help" aria-label="Como usar"><span data-icon="info"></span>Como usar</button>
       <button data-view="sources"><span data-icon="layers"></span>Dados e premissas</button>
+      </details>
     </nav>
     <div class="sidebar-bottom"><div class="demo-badge"><i></i>AMBIENTE DE SIMULAÇÃO</div><p>Explore uma operação fictícia sobre ruas reais.</p><div class="sidebar-footer">isp-recomendacao · inteligência para provedores<span>Protótipo ISP / v0.1</span></div></div>
   </aside>
@@ -35,6 +38,11 @@
     <div class="content">
       <div class="page-heading"><div><div class="eyebrow">INTELIGÊNCIA PARA PROVEDORES</div><h1 id="page-title">Seu território, conectado.</h1><p id="page-subtitle">Entenda onde estão seus clientes, sua rede e as próximas oportunidades.</p></div><button class="button secondary" id="export"><span data-icon="download"></span>Exportar instalações</button></div>
       <div class="simulation-notice"><span data-icon="info"></span><span><strong>Dados demonstrativos.</strong> Rede, clientes e indicadores operacionais são fictícios. Ruas: OpenStreetMap. Sem conexão com equipamentos reais.</span><button id="see-sources">Ver premissas ↗</button></div>
+      <section id="hoje-section" hidden aria-label="Quem abordar hoje">
+        <div class="hoje-controls"><select id="hoje-city" aria-label="Cidade"><option value="all">Todas as cidades</option><option value="serra">Serra</option><option value="vila-velha">Vila Velha</option><option value="vitoria">Vitória</option></select><select id="hoje-segment" aria-label="Segmento"><option value="all">Comercial e industrial</option><option value="comercial">Comercial</option><option value="industrial">Industrial</option></select><select id="hoje-status" aria-label="Situação"><option value="abordar">A abordar</option><option value="feitos">Já registrados</option><option value="todos">Todos</option></select></div>
+        <p id="hoje-status-line" role="status">Carregando…</p>
+        <div class="hoje-layout"><div id="hoje-map"></div><div><div id="hoje-list"></div><div class="leads-more"><button class="button" id="hoje-more" hidden>Mostrar mais</button></div></div></div>
+      </section>
       <section id="filters" class="filters" aria-label="Filtros territoriais"><label><span data-icon="pin"></span><span class="sr-only">Cidade</span><select id="city" aria-label="Cidade"><option value="all">Todas as cidades</option></select></label><label><span class="sr-only">Setor demonstrativo</span><select id="sector" aria-label="Setor demonstrativo"><option value="all">Todos os setores</option><option>Norte</option><option>Sul</option><option>Leste</option><option>Oeste</option></select></label><span class="filter-note">Setores são divisões demonstrativas, não bairros oficiais.</span><button id="clear-filters">Limpar filtros</button></section>
       <section id="kpis" class="kpis" aria-label="Indicadores"></section>
       <section id="map-section" class="map-layout">

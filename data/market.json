@@ -7,7 +7,7 @@
     "license": "Creative Commons Attribution",
     "synthetic": false,
     "periodicity": "Mensal",
-    "retrieved_at": "2026-11-02",
+    "retrieved_at": "2026-12-02",
     "unit": "Acessos em serviço declarados pelas prestadoras à ANATEL, por município",
     "limitations": [
       "Autodeclarado pelas prestadoras; nem todas enviam dados todo mês, o que pode subestimar provedores pequenos.",
@@ -23,144 +23,124 @@
       "name": "Pouso Alegre",
       "uf": "MG",
       "scope": "network",
-      "reference_month": "2026-09",
-      "total_accesses": 49645,
-      "distinct_providers": 85,
+      "reference_month": "2026-10",
+      "total_accesses": 45489,
+      "distinct_providers": 83,
       "ranking": [
         {
           "company": "VIVO",
-          "accesses": 12408,
-          "share": 0.2499
+          "accesses": 12504,
+          "share": 0.2749
         },
         {
           "company": "CLARO",
-          "accesses": 11584,
-          "share": 0.2333
+          "accesses": 11694,
+          "share": 0.2571
         },
         {
           "company": "OI",
-          "accesses": 5655,
-          "share": 0.1139
+          "accesses": 5602,
+          "share": 0.1232
         },
         {
           "company": "ALARES",
-          "accesses": 5409,
-          "share": 0.109
-        },
-        {
-          "company": "SKY/ZAAZ",
-          "accesses": 2980,
-          "share": 0.06
+          "accesses": 5401,
+          "share": 0.1187
         },
         {
           "company": "Agnet Bandalarga",
-          "accesses": 2672,
-          "share": 0.0538
+          "accesses": 2818,
+          "share": 0.0619
         },
         {
           "company": "KORE BRASIL",
-          "accesses": 1990,
-          "share": 0.0401
+          "accesses": 2032,
+          "share": 0.0447
         },
         {
           "company": "Viva Vox Telecom",
-          "accesses": 1601,
-          "share": 0.0322
-        },
-        {
-          "company": "Turbonet",
-          "accesses": 1429,
-          "share": 0.0288
+          "accesses": 1616,
+          "share": 0.0355
         },
         {
           "company": "Fullnet Telecomunicacoes",
-          "accesses": 934,
-          "share": 0.0188
+          "accesses": 955,
+          "share": 0.021
         },
         {
           "company": "TIM",
-          "accesses": 570,
-          "share": 0.0115
+          "accesses": 592,
+          "share": 0.013
         },
         {
           "company": "G6 INTERNET",
-          "accesses": 496,
-          "share": 0.01
+          "accesses": 501,
+          "share": 0.011
         },
         {
           "company": "Fullnet Telecom",
-          "accesses": 350,
-          "share": 0.0071
+          "accesses": 426,
+          "share": 0.0094
         },
         {
           "company": "STARLINK BRAZIL SERVICOS DE INTERNET LTDA.",
-          "accesses": 293,
-          "share": 0.0059
+          "accesses": 296,
+          "share": 0.0065
         },
         {
           "company": "Barbosa Net",
-          "accesses": 234,
-          "share": 0.0047
+          "accesses": 239,
+          "share": 0.0053
         },
         {
           "company": "ALGAR (CTBC TELECOM)",
-          "accesses": 142,
-          "share": 0.0029
+          "accesses": 145,
+          "share": 0.0032
         },
         {
           "company": "NETWAY",
-          "accesses": 141,
-          "share": 0.0028
-        },
-        {
-          "company": "Sulnet",
-          "accesses": 98,
-          "share": 0.002
+          "accesses": 144,
+          "share": 0.0032
         },
         {
           "company": "J.a Telecom",
           "accesses": 96,
-          "share": 0.0019
-        },
-        {
-          "company": "American Tower do Brasil-comunicacao Multimidia Ltda.",
-          "accesses": 85,
-          "share": 0.0017
+          "share": 0.0021
         },
         {
           "company": "Starnet",
-          "accesses": 84,
+          "accesses": 77,
           "share": 0.0017
         },
         {
           "company": "Eletro Sat Telecom",
-          "accesses": 56,
-          "share": 0.0011
-        },
-        {
-          "company": "BELMAKE TELECOMUNICACOES",
-          "accesses": 43,
-          "share": 0.0009
+          "accesses": 62,
+          "share": 0.0014
         },
         {
           "company": "Sergio das Gracas Paulino",
           "accesses": 41,
-          "share": 0.0008
+          "share": 0.0009
         },
         {
-          "company": "Wikilink",
-          "accesses": 36,
-          "share": 0.0007
+          "company": "BELMAKE TELECOMUNICACOES",
+          "accesses": 37,
+          "share": 0.0008
         },
         {
           "company": "HUGHES",
           "accesses": 22,
-          "share": 0.0004
+          "share": 0.0005
         },
         {
           "company": "GIGA MAIS FIBRA",
-          "accesses": 20,
+          "accesses": 17,
           "share": 0.0004
+        },
+        {
+          "company": "Martins Telecomunicacoes Ltda",
+          "accesses": 14,
+          "share": 0.0003
         },
         {
           "company": "Infonet Telecomunicacoes",
@@ -173,62 +153,42 @@
           "share": 0.0002
         },
         {
-          "company": "Martins Telecomunicacoes Ltda",
-          "accesses": 11,
-          "share": 0.0002
-        },
-        {
           "company": "BRASIL TECPAR",
           "accesses": 10,
           "share": 0.0002
         },
         {
-          "company": "DATANET PROVEDOR DE INTERNET LTDA.",
+          "company": "Sbs - Net Telecomunicacoes",
           "accesses": 9,
           "share": 0.0002
         },
         {
-          "company": "Sbs - Net Telecomunicacoes",
-          "accesses": 8,
+          "company": "ITACOLOMI COMUNICAÇÃO LTDA",
+          "accesses": 9,
+          "share": 0.0002
+        },
+        {
+          "company": "NORTH TECNOLOGIA",
+          "accesses": 7,
           "share": 0.0002
         },
         {
           "company": "Ufinet Brasil",
           "accesses": 7,
-          "share": 0.0001
-        },
-        {
-          "company": "ITACOLOMI COMUNICAÇÃO LTDA",
-          "accesses": 7,
-          "share": 0.0001
-        },
-        {
-          "company": "NORTH TECNOLOGIA",
-          "accesses": 7,
-          "share": 0.0001
+          "share": 0.0002
         },
         {
           "company": "Cirion Technologies do Brasil Ltda",
-          "accesses": 6,
-          "share": 0.0001
-        },
-        {
-          "company": "LINX TELECOMUNICAÇÕES",
           "accesses": 5,
           "share": 0.0001
         },
         {
-          "company": "Latwan Conectividade Ltda",
-          "accesses": 4,
-          "share": 0.0001
-        },
-        {
-          "company": "LOGICLINK TELECOM",
-          "accesses": 4,
-          "share": 0.0001
-        },
-        {
           "company": "ATIVE TELECOMUNICACOES S.A.",
+          "accesses": 4,
+          "share": 0.0001
+        },
+        {
+          "company": "Netwii",
           "accesses": 4,
           "share": 0.0001
         },
@@ -238,22 +198,17 @@
           "share": 0.0001
         },
         {
-          "company": "Netwii",
-          "accesses": 3,
+          "company": "TELEBRAS",
+          "accesses": 4,
           "share": 0.0001
         },
         {
-          "company": "Cnc Telecomunicacoes Ltda",
-          "accesses": 3,
+          "company": "Latwan Conectividade Ltda",
+          "accesses": 4,
           "share": 0.0001
         },
         {
-          "company": "Wipi",
-          "accesses": 3,
-          "share": 0.0001
-        },
-        {
-          "company": "Infotec",
+          "company": "LINX TELECOMUNICAÇÕES",
           "accesses": 3,
           "share": 0.0001
         },
@@ -263,12 +218,17 @@
           "share": 0.0001
         },
         {
-          "company": "Flix Fibra",
+          "company": "Infotec",
           "accesses": 3,
           "share": 0.0001
         },
         {
-          "company": "BT",
+          "company": "Wipi",
+          "accesses": 3,
+          "share": 0.0001
+        },
+        {
+          "company": "Flix Fibra",
           "accesses": 3,
           "share": 0.0001
         },
@@ -278,22 +238,7 @@
           "share": 0.0001
         },
         {
-          "company": "Viasat Brasil Servicos de Comunicacoes Ltda",
-          "accesses": 2,
-          "share": 0.0
-        },
-        {
-          "company": "IMAX WIRELESS",
-          "accesses": 2,
-          "share": 0.0
-        },
-        {
-          "company": "IN PROVEDOR DE INTERNET LTDA",
-          "accesses": 2,
-          "share": 0.0
-        },
-        {
-          "company": "INFOMAISNET TELECOM",
+          "company": "Wasat Telecom Ltda",
           "accesses": 2,
           "share": 0.0
         },
@@ -303,17 +248,42 @@
           "share": 0.0
         },
         {
-          "company": "Wasat Telecom Ltda",
+          "company": "AW TELECOM INTERNET SOLUTIONS",
           "accesses": 2,
           "share": 0.0
         },
         {
-          "company": "MEGATELECOM",
+          "company": "INFOMAISNET TELECOM",
           "accesses": 2,
           "share": 0.0
         },
         {
-          "company": "Infinit Fibra Provedor de Internet",
+          "company": "IN PROVEDOR DE INTERNET LTDA",
+          "accesses": 2,
+          "share": 0.0
+        },
+        {
+          "company": "BT",
+          "accesses": 2,
+          "share": 0.0
+        },
+        {
+          "company": "CHINA MOBILE INTERNATIONAL (BRAZIL) TECNOLOGIA DA INFORMACAO LTDA.",
+          "accesses": 2,
+          "share": 0.0
+        },
+        {
+          "company": "Viasat Brasil Servicos de Comunicacoes Ltda",
+          "accesses": 2,
+          "share": 0.0
+        },
+        {
+          "company": "UTIL TECNOLOGIA VG",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "TEXNET",
           "accesses": 1,
           "share": 0.0
         },
@@ -323,47 +293,7 @@
           "share": 0.0
         },
         {
-          "company": "Jane Claudia Ramalho de Araujo",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "Verizon Telecomunicacoes do Brasil Ltda",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "ICONECTA",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "UTIL TECNOLOGIA VG",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "TECNET - PROVEDOR INTERNET BANDA LARGA",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "Axtelecom Ltda",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "XXX",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "Century Telecom",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "UAI LINK",
+          "company": "MEGANET TELECOM",
           "accesses": 1,
           "share": 0.0
         },
@@ -373,17 +303,12 @@
           "share": 0.0
         },
         {
-          "company": "TERA NETWORK",
+          "company": "REDE TUPINIQUIM DE COMUNICACAO EIRELI",
           "accesses": 1,
           "share": 0.0
         },
         {
-          "company": "G.v.r. Telecom",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "Online Conect Telecom Ltda",
+          "company": "XXX",
           "accesses": 1,
           "share": 0.0
         },
@@ -393,37 +318,22 @@
           "share": 0.0
         },
         {
-          "company": "Tuddo Telecom Ltda",
+          "company": "MEGATELECOM",
           "accesses": 1,
           "share": 0.0
         },
         {
-          "company": "Belli Net",
+          "company": "Internitro",
           "accesses": 1,
           "share": 0.0
         },
         {
-          "company": "AT&T GLOBAL NETWORK SERVICES BRASIL LTDA",
+          "company": "Rap 10 Internet Ltda",
           "accesses": 1,
           "share": 0.0
         },
         {
-          "company": "REDE BRASIL NETWORKS",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "ST1 INTERNET",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "HIDRONET TELECOM",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "PRG NET",
+          "company": "G.v.r. Telecom",
           "accesses": 1,
           "share": 0.0
         },
@@ -433,7 +343,42 @@
           "share": 0.0
         },
         {
+          "company": "TERA NETWORK",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
           "company": "Ragtek Tecnologia",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "ST1 INTERNET",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "PRG NET",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Jane Claudia Ramalho de Araujo",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "UAI LINK",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "IMAX WIRELESS",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Century Telecom",
           "accesses": 1,
           "share": 0.0
         },
@@ -443,12 +388,57 @@
           "share": 0.0
         },
         {
+          "company": "Online Conect Telecom Ltda",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Cnc Telecomunicacoes Ltda",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Telemidia",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Axtelecom Ltda",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
           "company": "Vr Internet Ltda",
           "accesses": 1,
           "share": 0.0
         },
         {
-          "company": "MAXNET TELECOM",
+          "company": "ICONECTA",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "REDE BRASIL NETWORKS",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Verizon Telecomunicacoes do Brasil Ltda",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "AT&T GLOBAL NETWORK SERVICES BRASIL LTDA",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Tuddo Telecom Ltda",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "HIDRONET TELECOM",
           "accesses": 1,
           "share": 0.0
         }
@@ -528,15 +518,19 @@
         },
         {
           "month": "2026-07",
-          "accesses": 48985
+          "accesses": 48986
         },
         {
           "month": "2026-08",
-          "accesses": 49356
+          "accesses": 49360
         },
         {
           "month": "2026-09",
-          "accesses": 49645
+          "accesses": 49657
+        },
+        {
+          "month": "2026-10",
+          "accesses": 45489
         }
       ]
     },
@@ -545,103 +539,93 @@
       "name": "Itajubá",
       "uf": "MG",
       "scope": "network",
-      "reference_month": "2026-09",
-      "total_accesses": 39033,
-      "distinct_providers": 36,
+      "reference_month": "2026-10",
+      "total_accesses": 37127,
+      "distinct_providers": 37,
       "ranking": [
         {
           "company": "G6 INTERNET",
-          "accesses": 21522,
-          "share": 0.5514
+          "accesses": 21525,
+          "share": 0.5798
         },
         {
           "company": "ALARES",
-          "accesses": 3611,
-          "share": 0.0925
+          "accesses": 3572,
+          "share": 0.0962
         },
         {
           "company": "CLARO",
-          "accesses": 3477,
-          "share": 0.0891
+          "accesses": 3467,
+          "share": 0.0934
         },
         {
           "company": "ATIVE TELECOMUNICACOES S.A.",
-          "accesses": 3365,
-          "share": 0.0862
+          "accesses": 3360,
+          "share": 0.0905
         },
         {
           "company": "VIVO",
-          "accesses": 3071,
-          "share": 0.0787
-        },
-        {
-          "company": "SKY/ZAAZ",
-          "accesses": 1867,
-          "share": 0.0478
+          "accesses": 3097,
+          "share": 0.0834
         },
         {
           "company": "Moov Telecom",
-          "accesses": 489,
-          "share": 0.0125
+          "accesses": 499,
+          "share": 0.0134
         },
         {
           "company": "UAI FAI TELECOM",
           "accesses": 440,
-          "share": 0.0113
-        },
-        {
-          "company": "JETWEB INTERNET ACCESS LTDA",
-          "accesses": 344,
-          "share": 0.0088
+          "share": 0.0119
         },
         {
           "company": "Agronet",
-          "accesses": 337,
-          "share": 0.0086
+          "accesses": 348,
+          "share": 0.0094
+        },
+        {
+          "company": "JETWEB INTERNET ACCESS LTDA",
+          "accesses": 338,
+          "share": 0.0091
         },
         {
           "company": "Flash Telecom",
           "accesses": 145,
-          "share": 0.0037
+          "share": 0.0039
         },
         {
           "company": "STARLINK BRAZIL SERVICOS DE INTERNET LTDA.",
-          "accesses": 87,
-          "share": 0.0022
+          "accesses": 90,
+          "share": 0.0024
         },
         {
           "company": "OI",
           "accesses": 86,
-          "share": 0.0022
+          "share": 0.0023
         },
         {
           "company": "Fullnet Telecom",
           "accesses": 63,
-          "share": 0.0016
-        },
-        {
-          "company": "American Tower do Brasil-comunicacao Multimidia Ltda.",
-          "accesses": 39,
-          "share": 0.001
+          "share": 0.0017
         },
         {
           "company": "HUGHES",
           "accesses": 13,
-          "share": 0.0003
+          "share": 0.0004
         },
         {
           "company": "Sbs - Net Telecomunicacoes",
           "accesses": 13,
-          "share": 0.0003
-        },
-        {
-          "company": "Nova Fiber Internet Ltda",
-          "accesses": 8,
-          "share": 0.0002
+          "share": 0.0004
         },
         {
           "company": "Fullnet Telecomunicacoes",
-          "accesses": 8,
+          "accesses": 9,
+          "share": 0.0002
+        },
+        {
+          "company": "Nova Fiber Internet Ltda",
+          "accesses": 9,
           "share": 0.0002
         },
         {
@@ -665,22 +649,27 @@
           "share": 0.0001
         },
         {
-          "company": "MEGATELECOM",
-          "accesses": 4,
-          "share": 0.0001
-        },
-        {
           "company": "ALGAR (CTBC TELECOM)",
           "accesses": 4,
           "share": 0.0001
         },
         {
-          "company": "DINAMICA TELECOM",
-          "accesses": 3,
+          "company": "TELEBRAS",
+          "accesses": 4,
           "share": 0.0001
         },
         {
           "company": "WAY TELECOM",
+          "accesses": 3,
+          "share": 0.0001
+        },
+        {
+          "company": "MEGATELECOM",
+          "accesses": 3,
+          "share": 0.0001
+        },
+        {
+          "company": "DINAMICA TELECOM",
           "accesses": 3,
           "share": 0.0001
         },
@@ -700,12 +689,27 @@
           "share": 0.0001
         },
         {
+          "company": "Infotec",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Autotrac Connection Ltda",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
           "company": "Viasat Brasil Servicos de Comunicacoes Ltda",
           "accesses": 1,
           "share": 0.0
         },
         {
-          "company": "Infotec",
+          "company": "YUKALINE TELECOM",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Rap 10 Internet Ltda",
           "accesses": 1,
           "share": 0.0
         },
@@ -715,17 +719,12 @@
           "share": 0.0
         },
         {
-          "company": "INFO HOUSE INFORMÁTICA E PAPEIS LTDA - ME",
+          "company": "S&n Telecom",
           "accesses": 1,
           "share": 0.0
         },
         {
           "company": "ORANGE BUSINESS SERVICES",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "S&n Telecom",
           "accesses": 1,
           "share": 0.0
         }
@@ -809,11 +808,15 @@
         },
         {
           "month": "2026-08",
-          "accesses": 38978
+          "accesses": 38982
         },
         {
           "month": "2026-09",
-          "accesses": 39033
+          "accesses": 39038
+        },
+        {
+          "month": "2026-10",
+          "accesses": 37127
         }
       ]
     },
@@ -822,99 +825,94 @@
       "name": "Santa Rita do Sapucaí",
       "uf": "MG",
       "scope": "network",
-      "reference_month": "2026-09",
-      "total_accesses": 15542,
+      "reference_month": "2026-10",
+      "total_accesses": 12956,
       "distinct_providers": 31,
       "ranking": [
         {
           "company": "Viva Vox Telecom",
-          "accesses": 7604,
-          "share": 0.4893
-        },
-        {
-          "company": "SKY/ZAAZ",
-          "accesses": 2572,
-          "share": 0.1655
+          "accesses": 7606,
+          "share": 0.5871
         },
         {
           "company": "VIVO",
-          "accesses": 2336,
-          "share": 0.1503
+          "accesses": 2352,
+          "share": 0.1815
         },
         {
           "company": "ALARES",
-          "accesses": 1447,
-          "share": 0.0931
+          "accesses": 1420,
+          "share": 0.1096
         },
         {
           "company": "OI",
-          "accesses": 479,
-          "share": 0.0308
+          "accesses": 493,
+          "share": 0.0381
         },
         {
           "company": "G6 INTERNET",
-          "accesses": 217,
-          "share": 0.014
+          "accesses": 218,
+          "share": 0.0168
         },
         {
           "company": "Fullnet Telecom",
           "accesses": 161,
-          "share": 0.0104
+          "share": 0.0124
         },
         {
           "company": "CLARO",
-          "accesses": 147,
-          "share": 0.0095
+          "accesses": 142,
+          "share": 0.011
         },
         {
           "company": "STARLINK BRAZIL SERVICOS DE INTERNET LTDA.",
-          "accesses": 127,
-          "share": 0.0082
+          "accesses": 129,
+          "share": 0.01
         },
         {
           "company": "NETWAY",
-          "accesses": 103,
-          "share": 0.0066
+          "accesses": 102,
+          "share": 0.0079
         },
         {
           "company": "REGIS NET INFORMATICA LTDA",
-          "accesses": 88,
-          "share": 0.0057
+          "accesses": 93,
+          "share": 0.0072
         },
         {
           "company": "Vale & Vale Telecomunicacoes Ltda",
-          "accesses": 82,
-          "share": 0.0053
+          "accesses": 83,
+          "share": 0.0064
         },
         {
           "company": "ATIVE TELECOMUNICACOES S.A.",
           "accesses": 80,
-          "share": 0.0051
-        },
-        {
-          "company": "American Tower do Brasil-comunicacao Multimidia Ltda.",
-          "accesses": 27,
-          "share": 0.0017
+          "share": 0.0062
         },
         {
           "company": "TIM",
-          "accesses": 20,
-          "share": 0.0013
+          "accesses": 21,
+          "share": 0.0016
         },
         {
           "company": "Axtelecom Ltda",
           "accesses": 13,
-          "share": 0.0008
+          "share": 0.001
         },
         {
           "company": "Fullnet Telecomunicacoes",
           "accesses": 11,
-          "share": 0.0007
+          "share": 0.0008
         },
         {
           "company": "HUGHES",
           "accesses": 5,
-          "share": 0.0003
+          "share": 0.0004
+        },
+        {
+          "company": "TELEBRAS",
+          "accesses": 5,
+          "share": 0.0004
         },
         {
           "company": "BRASIL TECPAR",
@@ -927,18 +925,23 @@
           "share": 0.0003
         },
         {
-          "company": "LINX TELECOMUNICAÇÕES",
-          "accesses": 3,
+          "company": "ALGAR (CTBC TELECOM)",
+          "accesses": 2,
           "share": 0.0002
         },
         {
           "company": "Verizon Telecomunicacoes do Brasil Ltda",
           "accesses": 2,
+          "share": 0.0002
+        },
+        {
+          "company": "Century Telecom",
+          "accesses": 1,
           "share": 0.0001
         },
         {
-          "company": "ALGAR (CTBC TELECOM)",
-          "accesses": 2,
+          "company": "HISPAMAR",
+          "accesses": 1,
           "share": 0.0001
         },
         {
@@ -952,22 +955,17 @@
           "share": 0.0001
         },
         {
-          "company": "HISPAMAR",
+          "company": "Sbs - Net Telecomunicacoes",
+          "accesses": 1,
+          "share": 0.0001
+        },
+        {
+          "company": "Rap 10 Internet Ltda",
           "accesses": 1,
           "share": 0.0001
         },
         {
           "company": "Gox",
-          "accesses": 1,
-          "share": 0.0001
-        },
-        {
-          "company": "Century Telecom",
-          "accesses": 1,
-          "share": 0.0001
-        },
-        {
-          "company": "Sbs - Net Telecomunicacoes",
           "accesses": 1,
           "share": 0.0001
         },
@@ -978,6 +976,11 @@
         },
         {
           "company": "MINAS NET MAIS",
+          "accesses": 1,
+          "share": 0.0001
+        },
+        {
+          "company": "Lba Solucoes e Consultoria Ltda",
           "accesses": 1,
           "share": 0.0001
         }
@@ -1061,11 +1064,15 @@
         },
         {
           "month": "2026-08",
-          "accesses": 15455
+          "accesses": 15460
         },
         {
           "month": "2026-09",
-          "accesses": 15542
+          "accesses": 15548
+        },
+        {
+          "month": "2026-10",
+          "accesses": 12956
         }
       ]
     },
@@ -1074,34 +1081,34 @@
       "name": "Vila Velha",
       "uf": "ES",
       "scope": "network",
-      "reference_month": "2026-09",
-      "total_accesses": 178032,
+      "reference_month": "2026-10",
+      "total_accesses": 177930,
       "distinct_providers": 65,
       "ranking": [
         {
           "company": "CLARO",
-          "accesses": 50098,
-          "share": 0.2814
+          "accesses": 50036,
+          "share": 0.2812
         },
         {
           "company": "R7 TELECOMUNICACOES LTDA",
-          "accesses": 41603,
-          "share": 0.2337
+          "accesses": 41791,
+          "share": 0.2349
         },
         {
           "company": "VIVO",
-          "accesses": 39343,
-          "share": 0.221
+          "accesses": 40015,
+          "share": 0.2249
         },
         {
           "company": "GIGA MAIS FIBRA",
-          "accesses": 19321,
-          "share": 0.1085
+          "accesses": 19100,
+          "share": 0.1073
         },
         {
           "company": "OI",
-          "accesses": 13797,
-          "share": 0.0775
+          "accesses": 13902,
+          "share": 0.0781
         },
         {
           "company": "VELOCINET",
@@ -1111,27 +1118,27 @@
         {
           "company": "SUPERNETMAIS TELECOMUNICACOES LTDA",
           "accesses": 2038,
-          "share": 0.0114
+          "share": 0.0115
         },
         {
           "company": "PW INTERNET BANDA LARGA",
-          "accesses": 1425,
+          "accesses": 1428,
           "share": 0.008
         },
         {
           "company": "ALGAR (CTBC TELECOM)",
-          "accesses": 998,
+          "accesses": 1004,
           "share": 0.0056
         },
         {
           "company": "Conect Ja",
-          "accesses": 884,
-          "share": 0.005
+          "accesses": 880,
+          "share": 0.0049
         },
         {
           "company": "TIM",
-          "accesses": 820,
-          "share": 0.0046
+          "accesses": 846,
+          "share": 0.0048
         },
         {
           "company": "Connectvilla Telecom",
@@ -1140,17 +1147,17 @@
         },
         {
           "company": "STARLINK BRAZIL SERVICOS DE INTERNET LTDA.",
-          "accesses": 620,
-          "share": 0.0035
+          "accesses": 639,
+          "share": 0.0036
         },
         {
           "company": "Exo",
-          "accesses": 513,
-          "share": 0.0029
+          "accesses": 503,
+          "share": 0.0028
         },
         {
           "company": "Start Telecomunicacoes",
-          "accesses": 443,
+          "accesses": 441,
           "share": 0.0025
         },
         {
@@ -1159,44 +1166,29 @@
           "share": 0.0024
         },
         {
-          "company": "GIGANET COMUNICAÇÕES MULTIMÍDIA LTDA-ME",
-          "accesses": 406,
-          "share": 0.0023
-        },
-        {
           "company": "Conexao Brasil",
-          "accesses": 297,
-          "share": 0.0017
-        },
-        {
-          "company": "Voe Telecom",
-          "accesses": 289,
+          "accesses": 292,
           "share": 0.0016
         },
         {
           "company": "GIG@NET",
-          "accesses": 276,
+          "accesses": 286,
           "share": 0.0016
         },
         {
           "company": "Skynet Telecom",
-          "accesses": 269,
-          "share": 0.0015
+          "accesses": 278,
+          "share": 0.0016
+        },
+        {
+          "company": "VIA TELECOM",
+          "accesses": 227,
+          "share": 0.0013
         },
         {
           "company": "FIBRAMAR TELECOMUNICAÇÕES LTDA",
           "accesses": 214,
           "share": 0.0012
-        },
-        {
-          "company": "VIA TELECOM",
-          "accesses": 211,
-          "share": 0.0012
-        },
-        {
-          "company": "Submit Telecom",
-          "accesses": 188,
-          "share": 0.0011
         },
         {
           "company": "DINAMICA TELECOM",
@@ -1209,18 +1201,18 @@
           "share": 0.0005
         },
         {
+          "company": "Brasil Fibra",
+          "accesses": 72,
+          "share": 0.0004
+        },
+        {
           "company": "M V F Telecom e Servicos Ltda.",
           "accesses": 63,
           "share": 0.0004
         },
         {
-          "company": "ALFACOM TELECOMUNICACOES E MULTIMIDIA LTDA",
-          "accesses": 54,
-          "share": 0.0003
-        },
-        {
           "company": "PRIME TELECOM",
-          "accesses": 31,
+          "accesses": 32,
           "share": 0.0002
         },
         {
@@ -1229,13 +1221,13 @@
           "share": 0.0002
         },
         {
-          "company": "BRASIL TECPAR",
+          "company": "RENATO L SILVA TELECOMUNICAÇÕES ME",
           "accesses": 25,
           "share": 0.0001
         },
         {
-          "company": "RENATO L SILVA TELECOMUNICAÇÕES ME",
-          "accesses": 25,
+          "company": "BRASIL TECPAR",
+          "accesses": 23,
           "share": 0.0001
         },
         {
@@ -1259,23 +1251,33 @@
           "share": 0.0001
         },
         {
-          "company": "MEGATELECOM",
-          "accesses": 7,
+          "company": "Edsnet Telecom Limitada",
+          "accesses": 8,
           "share": 0.0
         },
         {
-          "company": "CLESAT TELECOM",
-          "accesses": 7,
-          "share": 0.0
-        },
-        {
-          "company": "Open Conect",
-          "accesses": 7,
+          "company": "Buzios Fibra Telecom Ltda",
+          "accesses": 6,
           "share": 0.0
         },
         {
           "company": "Connect World",
           "accesses": 6,
+          "share": 0.0
+        },
+        {
+          "company": "TELEBRAS",
+          "accesses": 6,
+          "share": 0.0
+        },
+        {
+          "company": "Open Conect",
+          "accesses": 6,
+          "share": 0.0
+        },
+        {
+          "company": "MEGATELECOM",
+          "accesses": 5,
           "share": 0.0
         },
         {
@@ -1289,8 +1291,8 @@
           "share": 0.0
         },
         {
-          "company": "INTERPLUS INTERNET",
-          "accesses": 3,
+          "company": "CLESAT TELECOM",
+          "accesses": 4,
           "share": 0.0
         },
         {
@@ -1304,12 +1306,17 @@
           "share": 0.0
         },
         {
+          "company": "INTERPLUS INTERNET",
+          "accesses": 3,
+          "share": 0.0
+        },
+        {
           "company": "Velocidade.net",
           "accesses": 3,
           "share": 0.0
         },
         {
-          "company": "Venn",
+          "company": "COGENT BRASIL TELECOMUNICACOES LTDA.",
           "accesses": 2,
           "share": 0.0
         },
@@ -1319,22 +1326,7 @@
           "share": 0.0
         },
         {
-          "company": "ALTA REDE CORPORATE",
-          "accesses": 2,
-          "share": 0.0
-        },
-        {
-          "company": "Novaredenet Ltda Me",
-          "accesses": 2,
-          "share": 0.0
-        },
-        {
           "company": "HIT TELECOMUNICACOES LTDA.",
-          "accesses": 2,
-          "share": 0.0
-        },
-        {
-          "company": "COGENT BRASIL TELECOMUNICACOES LTDA.",
           "accesses": 2,
           "share": 0.0
         },
@@ -1349,32 +1341,22 @@
           "share": 0.0
         },
         {
-          "company": "BDNET",
-          "accesses": 1,
+          "company": "Tuddo Telecom Ltda",
+          "accesses": 2,
+          "share": 0.0
+        },
+        {
+          "company": "ALTA REDE CORPORATE",
+          "accesses": 2,
+          "share": 0.0
+        },
+        {
+          "company": "Venn",
+          "accesses": 2,
           "share": 0.0
         },
         {
           "company": "Ultra Brasil Telecom Ltda",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "ORANGE BUSINESS SERVICES",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "TUDDO INTERNET",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "L A INTERNET",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "FUTURACONNECT",
           "accesses": 1,
           "share": 0.0
         },
@@ -1384,12 +1366,32 @@
           "share": 0.0
         },
         {
-          "company": "Tuddo Telecom Ltda",
+          "company": "Loga Internet",
           "accesses": 1,
           "share": 0.0
         },
         {
-          "company": "CONECTMAIS COMUNICACOES",
+          "company": "TUDDO INTERNET",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Infoc Telecom",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "L A INTERNET",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Novaredenet Ltda Me",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Plena Telecom",
           "accesses": 1,
           "share": 0.0
         },
@@ -1399,7 +1401,12 @@
           "share": 0.0
         },
         {
-          "company": "Loga Internet",
+          "company": "SENCINET LATAM BRA SIL LTDA EM RECUPERACAO JUDICIAL",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "ORANGE BUSINESS SERVICES",
           "accesses": 1,
           "share": 0.0
         }
@@ -1479,15 +1486,19 @@
         },
         {
           "month": "2026-07",
-          "accesses": 170851
+          "accesses": 171054
         },
         {
           "month": "2026-08",
-          "accesses": 171016
+          "accesses": 171050
         },
         {
           "month": "2026-09",
-          "accesses": 178032
+          "accesses": 178197
+        },
+        {
+          "month": "2026-10",
+          "accesses": 177930
         }
       ]
     },
@@ -1496,88 +1507,98 @@
       "name": "Vitória",
       "uf": "ES",
       "scope": "network",
-      "reference_month": "2026-09",
-      "total_accesses": 145460,
-      "distinct_providers": 72,
+      "reference_month": "2026-10",
+      "total_accesses": 147417,
+      "distinct_providers": 81,
       "ranking": [
         {
           "company": "CLARO",
-          "accesses": 53396,
-          "share": 0.3671
+          "accesses": 53361,
+          "share": 0.362
         },
         {
           "company": "VIVO",
-          "accesses": 48605,
-          "share": 0.3341
+          "accesses": 49186,
+          "share": 0.3337
         },
         {
           "company": "OI",
-          "accesses": 19719,
-          "share": 0.1356
+          "accesses": 19714,
+          "share": 0.1337
         },
         {
           "company": "GIGA MAIS FIBRA",
-          "accesses": 6303,
-          "share": 0.0433
-        },
-        {
-          "company": "R7 TELECOMUNICACOES LTDA",
-          "accesses": 4372,
-          "share": 0.0301
+          "accesses": 6201,
+          "share": 0.0421
         },
         {
           "company": "Conect Ja",
-          "accesses": 3984,
-          "share": 0.0274
+          "accesses": 4457,
+          "share": 0.0302
+        },
+        {
+          "company": "R7 TELECOMUNICACOES LTDA",
+          "accesses": 4364,
+          "share": 0.0296
         },
         {
           "company": "ARION SERVICES",
           "accesses": 1481,
-          "share": 0.0102
+          "share": 0.01
         },
         {
           "company": "ALGAR (CTBC TELECOM)",
-          "accesses": 1374,
-          "share": 0.0094
+          "accesses": 1376,
+          "share": 0.0093
         },
         {
           "company": "Razao Assessoria Empresarial Ltda",
-          "accesses": 1194,
-          "share": 0.0082
+          "accesses": 1150,
+          "share": 0.0078
         },
         {
           "company": "TIM",
-          "accesses": 892,
-          "share": 0.0061
+          "accesses": 923,
+          "share": 0.0063
         },
         {
           "company": "CLESAT TELECOM",
-          "accesses": 800,
-          "share": 0.0055
+          "accesses": 768,
+          "share": 0.0052
         },
         {
           "company": "INTERPLUS INTERNET",
-          "accesses": 683,
-          "share": 0.0047
+          "accesses": 767,
+          "share": 0.0052
         },
         {
-          "company": "Exo",
-          "accesses": 642,
-          "share": 0.0044
+          "company": "Vpn Telecom",
+          "accesses": 732,
+          "share": 0.005
         },
         {
           "company": "Hebert Cypriano Renon",
-          "accesses": 637,
-          "share": 0.0044
+          "accesses": 632,
+          "share": 0.0043
+        },
+        {
+          "company": "Exo",
+          "accesses": 628,
+          "share": 0.0043
         },
         {
           "company": "STARLINK BRAZIL SERVICOS DE INTERNET LTDA.",
-          "accesses": 577,
+          "accesses": 589,
           "share": 0.004
         },
         {
+          "company": "Vooi Fibra",
+          "accesses": 244,
+          "share": 0.0017
+        },
+        {
           "company": "DINAMICA TELECOM",
-          "accesses": 159,
+          "accesses": 157,
           "share": 0.0011
         },
         {
@@ -1596,18 +1617,18 @@
           "share": 0.0005
         },
         {
+          "company": "CONCOURSE TELECOMUNICACOES BRASIL LTDA.",
+          "accesses": 48,
+          "share": 0.0003
+        },
+        {
           "company": "ALTERNA TELECOMUNICACOES E CONECTIVIDADE LTDA",
           "accesses": 47,
           "share": 0.0003
         },
         {
-          "company": "CONCOURSE TELECOMUNICACOES BRASIL LTDA.",
-          "accesses": 44,
-          "share": 0.0003
-        },
-        {
           "company": "LINX TELECOMUNICAÇÕES",
-          "accesses": 34,
+          "accesses": 32,
           "share": 0.0002
         },
         {
@@ -1616,8 +1637,8 @@
           "share": 0.0002
         },
         {
-          "company": "Voe Telecom",
-          "accesses": 26,
+          "company": "TELEBRAS",
+          "accesses": 23,
           "share": 0.0002
         },
         {
@@ -1627,16 +1648,16 @@
         },
         {
           "company": "BRASIL TECPAR",
-          "accesses": 16,
-          "share": 0.0001
-        },
-        {
-          "company": "ALTA REDE CORPORATE",
-          "accesses": 13,
+          "accesses": 14,
           "share": 0.0001
         },
         {
           "company": "NORTH TECNOLOGIA",
+          "accesses": 13,
+          "share": 0.0001
+        },
+        {
+          "company": "ALTA REDE CORPORATE",
           "accesses": 13,
           "share": 0.0001
         },
@@ -1651,12 +1672,32 @@
           "share": 0.0001
         },
         {
+          "company": "Fik On Fibra Optica Ltda",
+          "accesses": 10,
+          "share": 0.0001
+        },
+        {
           "company": "Megalink Servicos",
           "accesses": 9,
           "share": 0.0001
         },
         {
+          "company": "Edsnet Telecom Limitada",
+          "accesses": 9,
+          "share": 0.0001
+        },
+        {
+          "company": "Villaggionet Telecomunicacoes",
+          "accesses": 7,
+          "share": 0.0
+        },
+        {
           "company": "HELP-INFO",
+          "accesses": 6,
+          "share": 0.0
+        },
+        {
+          "company": "HUGHES",
           "accesses": 6,
           "share": 0.0
         },
@@ -1666,18 +1707,18 @@
           "share": 0.0
         },
         {
-          "company": "HUGHES",
-          "accesses": 5,
+          "company": "Mamtech Tecnologia e Servicos S.a.",
+          "accesses": 6,
+          "share": 0.0
+        },
+        {
+          "company": "Plena Telecom",
+          "accesses": 6,
           "share": 0.0
         },
         {
           "company": "Connect World",
           "accesses": 5,
-          "share": 0.0
-        },
-        {
-          "company": "EQUINIX DO BRASIL TELECOMUNICAÇÕES LTDA.",
-          "accesses": 4,
           "share": 0.0
         },
         {
@@ -1691,37 +1732,32 @@
           "share": 0.0
         },
         {
-          "company": "Ufinet Brasil",
-          "accesses": 2,
+          "company": "SELIGA TELECOM",
+          "accesses": 4,
+          "share": 0.0
+        },
+        {
+          "company": "EQUINIX DO BRASIL TELECOMUNICAÇÕES LTDA.",
+          "accesses": 4,
+          "share": 0.0
+        },
+        {
+          "company": "Jmr Net",
+          "accesses": 3,
+          "share": 0.0
+        },
+        {
+          "company": "CHINA MOBILE INTERNATIONAL (BRAZIL) TECNOLOGIA DA INFORMACAO LTDA.",
+          "accesses": 3,
+          "share": 0.0
+        },
+        {
+          "company": "Alleo Tecnologia",
+          "accesses": 3,
           "share": 0.0
         },
         {
           "company": "SENCINET",
-          "accesses": 2,
-          "share": 0.0
-        },
-        {
-          "company": "JPP PANCINI LTDA - ME",
-          "accesses": 2,
-          "share": 0.0
-        },
-        {
-          "company": "WKVE TELECOM",
-          "accesses": 2,
-          "share": 0.0
-        },
-        {
-          "company": "ORBITEL",
-          "accesses": 2,
-          "share": 0.0
-        },
-        {
-          "company": "COGENT BRASIL TELECOMUNICACOES LTDA.",
-          "accesses": 2,
-          "share": 0.0
-        },
-        {
-          "company": "Telcoweb",
           "accesses": 2,
           "share": 0.0
         },
@@ -1731,7 +1767,27 @@
           "share": 0.0
         },
         {
-          "company": "JC TELECOMUNICACOES",
+          "company": "Telcoweb",
+          "accesses": 2,
+          "share": 0.0
+        },
+        {
+          "company": "ORBITEL",
+          "accesses": 2,
+          "share": 0.0
+        },
+        {
+          "company": "WKVE TELECOM",
+          "accesses": 2,
+          "share": 0.0
+        },
+        {
+          "company": "Ufinet Brasil",
+          "accesses": 2,
+          "share": 0.0
+        },
+        {
+          "company": "ULTRAGIGA",
           "accesses": 1,
           "share": 0.0
         },
@@ -1746,52 +1802,7 @@
           "share": 0.0
         },
         {
-          "company": "L A INTERNET",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "Zafex",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "Alleo Tecnologia",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "NET DRP",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "INET TELECOMUNICACAO",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "ULTRAGIGA",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "Infinit Fibra Provedor de Internet",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
           "company": "Viaon Fibra",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "Fazzy Telecom",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "Mowry Telecomunicacoes",
           "accesses": 1,
           "share": 0.0
         },
@@ -1801,12 +1812,27 @@
           "share": 0.0
         },
         {
-          "company": "BT",
+          "company": "COGENT BRASIL TELECOMUNICACOES LTDA.",
           "accesses": 1,
           "share": 0.0
         },
         {
-          "company": "Jej Net",
+          "company": "INET TELECOMUNICACAO",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Mowry Telecomunicacoes",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "NET MANIA",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Fazzy Telecom",
           "accesses": 1,
           "share": 0.0
         },
@@ -1816,7 +1842,7 @@
           "share": 0.0
         },
         {
-          "company": "MRM FIBRA",
+          "company": "Zafex",
           "accesses": 1,
           "share": 0.0
         },
@@ -1826,27 +1852,7 @@
           "share": 0.0
         },
         {
-          "company": "Tech Pignaton",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "TELE ARTE CELULARES",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "Cirion Technologies do Brasil Ltda",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "ORANGE BUSINESS SERVICES",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "Start Telecomunicacoes",
+          "company": "MRM FIBRA",
           "accesses": 1,
           "share": 0.0
         },
@@ -1856,7 +1862,57 @@
           "share": 0.0
         },
         {
+          "company": "JPP PANCINI LTDA - ME",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "BT",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Tech Pignaton",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "NET DRP",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "TELE ARTE CELULARES",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
           "company": "MULTICAST TELECOM",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "AGILIZA ASSESSORIA E CONSULTORIA EMPRESARIAL LTDA ME",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Start Telecomunicacoes",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "ORANGE BUSINESS SERVICES",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Cirion Technologies do Brasil Ltda",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "JC TELECOMUNICACOES",
           "accesses": 1,
           "share": 0.0
         }
@@ -1936,15 +1992,19 @@
         },
         {
           "month": "2026-07",
-          "accesses": 145697
+          "accesses": 146958
         },
         {
           "month": "2026-08",
-          "accesses": 147066
+          "accesses": 147401
         },
         {
           "month": "2026-09",
-          "accesses": 145460
+          "accesses": 146617
+        },
+        {
+          "month": "2026-10",
+          "accesses": 147417
         }
       ]
     },
@@ -1953,139 +2013,134 @@
       "name": "Serra",
       "uf": "ES",
       "scope": "network",
-      "reference_month": "2026-09",
-      "total_accesses": 143959,
-      "distinct_providers": 65,
+      "reference_month": "2026-10",
+      "total_accesses": 146406,
+      "distinct_providers": 68,
       "ranking": [
         {
           "company": "VIVO",
-          "accesses": 44731,
-          "share": 0.3107
+          "accesses": 45273,
+          "share": 0.3092
         },
         {
           "company": "CLARO",
-          "accesses": 33751,
-          "share": 0.2344
+          "accesses": 33887,
+          "share": 0.2315
         },
         {
           "company": "OI",
-          "accesses": 33589,
-          "share": 0.2333
+          "accesses": 33824,
+          "share": 0.231
         },
         {
           "company": "GIGA MAIS FIBRA",
-          "accesses": 7062,
-          "share": 0.0491
-        },
-        {
-          "company": "VIXNET",
-          "accesses": 4824,
-          "share": 0.0335
+          "accesses": 6957,
+          "share": 0.0475
         },
         {
           "company": "INTERPLUS INTERNET",
-          "accesses": 4790,
-          "share": 0.0333
+          "accesses": 5220,
+          "share": 0.0357
+        },
+        {
+          "company": "VIXNET",
+          "accesses": 4842,
+          "share": 0.0331
         },
         {
           "company": "CONECTMAIS COMUNICACOES",
-          "accesses": 2079,
-          "share": 0.0144
+          "accesses": 2143,
+          "share": 0.0146
         },
         {
           "company": "R7 TELECOMUNICACOES LTDA",
-          "accesses": 1894,
-          "share": 0.0132
+          "accesses": 1886,
+          "share": 0.0129
         },
         {
           "company": "TIM",
-          "accesses": 1782,
-          "share": 0.0124
+          "accesses": 1839,
+          "share": 0.0126
         },
         {
           "company": "Conect Ja",
-          "accesses": 1488,
-          "share": 0.0103
+          "accesses": 1487,
+          "share": 0.0102
         },
         {
           "company": "Netja Telecom",
-          "accesses": 1398,
-          "share": 0.0097
+          "accesses": 1410,
+          "share": 0.0096
+        },
+        {
+          "company": "Villaggionet Telecomunicacoes",
+          "accesses": 1162,
+          "share": 0.0079
         },
         {
           "company": "LAN TELECOM",
-          "accesses": 1011,
-          "share": 0.007
+          "accesses": 1000,
+          "share": 0.0068
         },
         {
           "company": "Net Planety",
           "accesses": 932,
-          "share": 0.0065
-        },
-        {
-          "company": "ALGAR (CTBC TELECOM)",
-          "accesses": 916,
           "share": 0.0064
         },
         {
+          "company": "ALGAR (CTBC TELECOM)",
+          "accesses": 926,
+          "share": 0.0063
+        },
+        {
           "company": "STARLINK BRAZIL SERVICOS DE INTERNET LTDA.",
-          "accesses": 761,
+          "accesses": 776,
           "share": 0.0053
         },
         {
-          "company": "HENRIQUE LEÃO RODRIGUES COELHO - ME",
+          "company": "OPÇOES.NET",
           "accesses": 483,
-          "share": 0.0034
+          "share": 0.0033
+        },
+        {
+          "company": "Fox Info",
+          "accesses": 477,
+          "share": 0.0033
         },
         {
           "company": "Exo",
-          "accesses": 332,
-          "share": 0.0023
+          "accesses": 326,
+          "share": 0.0022
         },
         {
           "company": "Volplink",
-          "accesses": 302,
+          "accesses": 313,
           "share": 0.0021
         },
         {
-          "company": "INTER LINK",
-          "accesses": 275,
-          "share": 0.0019
-        },
-        {
-          "company": "Voe Telecom",
-          "accesses": 237,
-          "share": 0.0016
-        },
-        {
           "company": "Playnet Telecom",
-          "accesses": 229,
-          "share": 0.0016
-        },
-        {
-          "company": "S-NET",
-          "accesses": 146,
-          "share": 0.001
+          "accesses": 249,
+          "share": 0.0017
         },
         {
           "company": "I.p Telecon",
           "accesses": 124,
-          "share": 0.0009
-        },
-        {
-          "company": "DINAMICA TELECOM",
-          "accesses": 109,
           "share": 0.0008
         },
         {
           "company": "Thundernet",
-          "accesses": 108,
+          "accesses": 110,
           "share": 0.0008
         },
         {
-          "company": "BRASIL TECPAR",
-          "accesses": 95,
+          "company": "DINAMICA TELECOM",
+          "accesses": 106,
           "share": 0.0007
+        },
+        {
+          "company": "BRASIL TECPAR",
+          "accesses": 94,
+          "share": 0.0006
         },
         {
           "company": "SDG TELECOM E SERVICOS LTDA - ME",
@@ -2108,8 +2163,13 @@
           "share": 0.0004
         },
         {
+          "company": "AGILIZA ASSESSORIA E CONSULTORIA EMPRESARIAL LTDA ME",
+          "accesses": 42,
+          "share": 0.0003
+        },
+        {
           "company": "GO FIBRA TELECOM",
-          "accesses": 33,
+          "accesses": 34,
           "share": 0.0002
         },
         {
@@ -2138,6 +2198,11 @@
           "share": 0.0001
         },
         {
+          "company": "Conect Sempre",
+          "accesses": 13,
+          "share": 0.0001
+        },
+        {
           "company": "Speed Net Telecom",
           "accesses": 12,
           "share": 0.0001
@@ -2153,17 +2218,7 @@
           "share": 0.0001
         },
         {
-          "company": "NV7 TELECOM",
-          "accesses": 5,
-          "share": 0.0
-        },
-        {
           "company": "Zafex",
-          "accesses": 4,
-          "share": 0.0
-        },
-        {
-          "company": "SSNET TELECOM",
           "accesses": 4,
           "share": 0.0
         },
@@ -2193,27 +2248,12 @@
           "share": 0.0
         },
         {
-          "company": "Inforbarra",
-          "accesses": 3,
-          "share": 0.0
-        },
-        {
           "company": "NORTH TECNOLOGIA",
           "accesses": 3,
           "share": 0.0
         },
         {
-          "company": "Viasat Brasil Servicos de Comunicacoes Ltda",
-          "accesses": 2,
-          "share": 0.0
-        },
-        {
-          "company": "Interviva Telecom e Servicos Ltda",
-          "accesses": 2,
-          "share": 0.0
-        },
-        {
-          "company": "ORANGE BUSINESS SERVICES",
+          "company": "Telcoweb",
           "accesses": 2,
           "share": 0.0
         },
@@ -2223,7 +2263,17 @@
           "share": 0.0
         },
         {
-          "company": "Telcoweb",
+          "company": "TELEBRAS",
+          "accesses": 2,
+          "share": 0.0
+        },
+        {
+          "company": "ORANGE BUSINESS SERVICES",
+          "accesses": 2,
+          "share": 0.0
+        },
+        {
+          "company": "Viasat Brasil Servicos de Comunicacoes Ltda",
           "accesses": 2,
           "share": 0.0
         },
@@ -2238,37 +2288,7 @@
           "share": 0.0
         },
         {
-          "company": "L A INTERNET",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "Fazzy Telecom",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "Redfox Internet",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "Link Ceara Telecom",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
           "company": "Avanca - K2 Telecom",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "MP INFORMATICA TELECOM",
-          "accesses": 1,
-          "share": 0.0
-        },
-        {
-          "company": "Verizon Telecomunicacoes do Brasil Ltda",
           "accesses": 1,
           "share": 0.0
         },
@@ -2279,6 +2299,61 @@
         },
         {
           "company": "Uversa Telecomunicacoes Eireli",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Ultra Nett Provedor",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Fazzy Telecom",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "TUDDO INTERNET",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Jmr Net",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "L A INTERNET",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Link Ceara Telecom",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Redfox Internet",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Velocis Internet",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "SENCINET LATAM BRA SIL LTDA EM RECUPERACAO JUDICIAL",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Verizon Telecomunicacoes do Brasil Ltda",
+          "accesses": 1,
+          "share": 0.0
+        },
+        {
+          "company": "Interviva Telecom e Servicos Ltda",
           "accesses": 1,
           "share": 0.0
         }
@@ -2358,15 +2433,19 @@
         },
         {
           "month": "2026-07",
-          "accesses": 146187
+          "accesses": 146246
         },
         {
           "month": "2026-08",
-          "accesses": 146578
+          "accesses": 146618
         },
         {
           "month": "2026-09",
-          "accesses": 143959
+          "accesses": 145739
+        },
+        {
+          "month": "2026-10",
+          "accesses": 146406
         }
       ]
     }

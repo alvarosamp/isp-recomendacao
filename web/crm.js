@@ -18,7 +18,7 @@ function crmSeedFromLeads(leads){
 }
 async function crmLoad(){
   await loadLeads();
-  const seed=crmSeedFromLeads(leadsData.leads).concat(CE.seedDeals(db.requests,db.meta.as_of).map(d=>({...d,mrr:CRM_MRR.residential,owner:'Vendas Varejo',priority:0})));
+  const seed=crmSeedFromLeads(leadsData.leads);
   let state={deals:[],seq:0};
   try{const raw=localStorage.getItem(CRM_KEY);if(raw)state=CE.validateImport({format:'urbia-isp-crm',...JSON.parse(raw)});}catch(e){crmStorageOk=false;}
   crmDeals=CE.mergeState(seed,state);crmSeq=state.seq;
@@ -57,7 +57,7 @@ function initCrm(){
 async function openCrm(){
   $('crm-status').textContent='Carregando funil…';
   try{if(!crmReady)crmReady=crmLoad();await crmReady;$('crm-content').hidden=false;renderCrm();
-    $('crm-status').textContent=`${n(crmDeals.length)} negócios · leads empresariais reais (sem contatos) + pedidos residenciais simulados · alterações salvas só neste navegador.`;
+    $('crm-status').textContent=`${n(crmDeals.length)} negócios · empresas reais (sem contatos) · alterações salvas só neste navegador.`;
   }catch(e){crmReady=null;$('crm-status').textContent=`CRM não carregado: ${e.message}`;}
 }
 function renderCrm(){

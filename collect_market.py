@@ -137,7 +137,7 @@ def build(rows):
             'license': 'Creative Commons Attribution',
             'synthetic': False,
             'periodicity': 'Mensal',
-            'retrieved_at': '2026-11-02',
+            'retrieved_at': '2026-12-02',
             'unit': 'Acessos em serviço declarados pelas prestadoras à ANATEL, por município',
             'limitations': [
                 'Autodeclarado pelas prestadoras; nem todas enviam dados todo mês, o que pode subestimar provedores pequenos.',
